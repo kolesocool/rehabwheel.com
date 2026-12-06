@@ -1,0 +1,72 @@
+{
+  "mckesson-standard": [
+    {
+      "src": "/assets/medical-supply/mckesson-standard.jpg",
+      "alt": "McKesson Standard Wheelchair | 20 in",
+      "caption": "Product photo"
+    }
+  ],
+  "mckesson-lightweight": [
+    {
+      "src": "/assets/medical-supply/mckesson-lightweight.jpg",
+      "alt": "McKesson Lightweight Wheelchair | 18 in",
+      "caption": "Product photo"
+    }
+  ],
+  "cruiser-iii": [
+    {
+      "src": "/assets/medical-supply/cruiser-iii.jpg",
+      "alt": "Drive Cruiser III Lightweight Wheelchair",
+      "caption": "Product photo"
+    }
+  ],
+  "cup-holder": [
+    {
+      "src": "/assets/medical-supply/cup-holder.jpg",
+      "alt": "Sheer Living Wheelchair Cup Holder",
+      "caption": "Product photo"
+    }
+  ],
+  "ramp": [
+    {
+      "src": "/assets/medical-supply/ramp.jpg",
+      "alt": "Drive Portable Wheelchair Ramp",
+      "caption": "Product photo"
+    }
+  ],
+  "mt06": [
+    {
+      "src": "/assets/medical-supply/mt06.jpg",
+      "alt": "MT06 Electric Handbike",
+      "caption": "Product photo"
+    }
+  ],
+  "cobra-gt4": [
+    {
+      "src": "/assets/medical-supply/cobra-gt4.jpg",
+      "alt": "Drive Medical Cobra GT4",
+      "caption": "Product photo"
+    }
+  ],
+  "es04": [
+    {
+      "src": "/assets/medical-supply/es04.jpg",
+      "alt": "ES04 Four-Wheel Mobility Scooter",
+      "caption": "Product photo"
+    }
+  ],
+  "yellowdrive": [
+    {
+      "src": "/assets/medical-supply/yellowdrive.jpg",
+      "alt": "YellowDrive Aluminum Power Wheelchair",
+      "caption": "Product photo"
+    }
+  ],
+  "suction-pump": [
+    {
+      "src": "/assets/medical-supply/suction-pump.jpg",
+      "alt": "Portable Medical Suction Pump",
+      "caption": "Product photo"
+    }
+  ]
+}
