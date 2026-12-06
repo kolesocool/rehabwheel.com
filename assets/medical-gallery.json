@@ -11,6 +11,20 @@
       "caption": "McKesson 146-SSP220DDA-SF — supplier view",
       "source": "https://glmedicalsupplies.com/mckesson-wheelchair-20-inch-seat-width-146-ssp220dda-sf/",
       "external": true
+    },
+    {
+      "src": "https://gilgalmedical.com/cdn/shop/files/1065278_dim.jpg?v=1741114727&width=480",
+      "alt": "McKesson 146-SSP220DDA-SF — dimension illustration",
+      "caption": "McKesson 146-SSP220DDA-SF — dimension illustration",
+      "source": "https://gilgalmedical.com/collections/standard-manual-wheelchair/products/mckesson-wheelchair-dual-axle-desk-length-arm-swing-away-footrest-black-upholstery-20-inch-seat-width-adult-350-lbs-weight-capacity",
+      "external": true
+    },
+    {
+      "src": "https://medentrx.com/images/detailed/205/mckesson-standard-20-inch-wheelchair-with-swing-away-footrests-and-detachable-desk-arms-482476.jpg",
+      "alt": "McKesson 20-inch standard wheelchair — front view",
+      "caption": "McKesson 20-inch standard wheelchair — front view",
+      "source": "https://medentrx.com/mckesson-standard-20-wheelchair-w-swing-away-footrests-and-detachable-desk-arms-298181/",
+      "external": true
     }
   ],
   "mckesson-lightweight": [
@@ -45,6 +59,27 @@
       "alt": "Drive K318DDA-SF — manufacturer reference photo",
       "caption": "Drive K318DDA-SF — manufacturer reference photo",
       "source": "https://shop.drivemedical.com/us/en/products/mobility/wheelchairs/standard-wheelchairs/cruiser-iii-wheelchair/p/K318DDA-SF",
+      "external": true
+    },
+    {
+      "src": "https://www.1800wheelchair.com/media/catalog/product/cache/df2f6ea3875c598a168c6a3718ba438c/c/r/cruiser-iii-35-lbs.jpg",
+      "alt": "Cruiser III — supplier gallery view",
+      "caption": "Cruiser III — supplier gallery view",
+      "source": "https://www.1800wheelchair.com/product/cruiser-iii-35-lbs-wheelchair/",
+      "external": true
+    },
+    {
+      "src": "https://www.1800wheelchair.com/media/catalog/product/cache/df2f6ea3875c598a168c6a3718ba438c/d/r/drive-cruiser3-side.jpg",
+      "alt": "Cruiser III — side view",
+      "caption": "Cruiser III — side view",
+      "source": "https://www.1800wheelchair.com/product/cruiser-iii-35-lbs-wheelchair/",
+      "external": true
+    },
+    {
+      "src": "https://www.1800wheelchair.com/media/catalog/product/cache/df2f6ea3875c598a168c6a3718ba438c/d/r/drive-cruiser3-fold.jpg",
+      "alt": "Cruiser III — folded frame",
+      "caption": "Cruiser III — folded frame",
+      "source": "https://www.1800wheelchair.com/product/cruiser-iii-35-lbs-wheelchair/",
       "external": true
     }
   ],
