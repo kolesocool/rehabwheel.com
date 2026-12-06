@@ -3,238 +3,394 @@
     {
       "src": "/assets/medical-supply/mckesson-standard.jpg",
       "alt": "McKesson Standard Wheelchair | 20 in",
-      "caption": "Product photo"
+      "caption": "Product photo",
+      "resolution": {
+        "width": 1080,
+        "height": 1350,
+        "status": "verified_from_repository_jpeg_header",
+        "minimumPassed": true
+      }
     },
     {
       "src": "https://cdn11.bigcommerce.com/s-5eaf2/images/stencil/500x659/products/62604/251568/8d2896e42ba879e6a887ba74444c14a4b2092ba0__63488.1746582007.jpg?c=2",
       "alt": "McKesson 146-SSP220DDA-SF — supplier view",
       "caption": "McKesson 146-SSP220DDA-SF — supplier view",
       "source": "https://glmedicalsupplies.com/mckesson-wheelchair-20-inch-seat-width-146-ssp220dda-sf/",
-      "external": true
+      "external": true,
+      "resolution": {
+        "status": "unverified_until_browser_load",
+        "minimumPassed": null
+      }
     },
     {
       "src": "https://imgcdn.mckesson.com/CumulusWeb/Images/Original_Image/1065278_dim.jpg",
       "alt": "McKesson 146-SSP220DDA-SF — official dimensions",
       "caption": "McKesson 146-SSP220DDA-SF — official dimensions",
       "source": "https://mms.mckesson.com/product/1065278/McKesson-Brand-146-SSP220DDA-SF",
-      "external": true
+      "external": true,
+      "resolution": {
+        "status": "unverified_until_browser_load",
+        "minimumPassed": null
+      }
     },
     {
       "src": "https://medentrx.com/images/detailed/205/mckesson-standard-20-inch-wheelchair-with-swing-away-footrests-and-detachable-desk-arms-482476.jpg",
       "alt": "McKesson 20-inch standard wheelchair — front view",
       "caption": "McKesson 20-inch standard wheelchair — front view",
       "source": "https://medentrx.com/mckesson-standard-20-wheelchair-w-swing-away-footrests-and-detachable-desk-arms-298181/",
-      "external": true
+      "external": true,
+      "resolution": {
+        "status": "unverified_until_browser_load",
+        "minimumPassed": null
+      }
     }
   ],
   "mckesson-lightweight": [
     {
       "src": "/assets/medical-supply/mckesson-lightweight.jpg",
       "alt": "McKesson Lightweight Wheelchair | 18 in",
-      "caption": "Product photo"
+      "caption": "Product photo",
+      "resolution": {
+        "width": 1080,
+        "height": 1350,
+        "status": "verified_from_repository_jpeg_header",
+        "minimumPassed": true
+      }
     },
     {
       "src": "https://cdn11.bigcommerce.com/s-5eaf2/images/stencil/original/products/62590/257908/18d714cfda5ecb75c70d160e5aa0b1af7af9c29f__22739.1746585824.jpg?c=2",
       "alt": "McKesson 146-K318DDA-SF — dimensions",
       "caption": "McKesson 146-K318DDA-SF — dimensions",
       "source": "https://glmedicalsupplies.com/mckesson-lightweight-wheelchair-18-inch-seat-width-146-k318dda-sf/",
-      "external": true
+      "external": true,
+      "resolution": {
+        "status": "unverified_until_browser_load",
+        "minimumPassed": null
+      }
     },
     {
       "src": "https://cdn11.bigcommerce.com/s-5eaf2/images/stencil/500x659/products/62590/257907/4728f05e9a3ab11b8fa5bbaea61156b926b47b10__48818.1746585824.jpg?c=2",
       "alt": "McKesson 146-K318DDA-SF — additional supplier view",
       "caption": "McKesson 146-K318DDA-SF — additional supplier view",
       "source": "https://glmedicalsupplies.com/mckesson-lightweight-wheelchair-18-inch-seat-width-146-k318dda-sf/",
-      "external": true
+      "external": true,
+      "resolution": {
+        "status": "unverified_until_browser_load",
+        "minimumPassed": null
+      }
     }
   ],
   "cruiser-iii": [
     {
       "src": "/assets/medical-supply/cruiser-iii.jpg",
       "alt": "Drive Cruiser III Lightweight Wheelchair",
-      "caption": "Product photo"
+      "caption": "Product photo",
+      "resolution": {
+        "width": 1080,
+        "height": 1350,
+        "status": "verified_from_repository_jpeg_header",
+        "minimumPassed": true
+      }
     },
     {
       "src": "https://shop.drivemedical.com/medias/K318DDA-SF?context=bWFzdGVyfGltYWdlc3wxNzEwNDR8aW1hZ2UvanBlZ3xhREF3TDJobE9DOHhNamMwTVRnMk56VXpOalF4TkM5TE16RTRSRVJCTFZOR3xjMDc4MzZhMmQ3YjA1NjE0M2VkZWRmYjQzNGFjMTFkYzEzN2Y1NGRmODVhYTAxNzdlODcwZmMzZjMzZGZmZWU1",
       "alt": "Drive K318DDA-SF — manufacturer reference photo",
       "caption": "Drive K318DDA-SF — manufacturer reference photo",
       "source": "https://shop.drivemedical.com/us/en/products/mobility/wheelchairs/standard-wheelchairs/cruiser-iii-wheelchair/p/K318DDA-SF",
-      "external": true
+      "external": true,
+      "resolution": {
+        "status": "unverified_until_browser_load",
+        "minimumPassed": null
+      }
     },
     {
       "src": "https://www.1800wheelchair.com/media/catalog/product/cache/df2f6ea3875c598a168c6a3718ba438c/c/r/cruiser-iii-35-lbs.jpg",
       "alt": "Cruiser III — supplier gallery view",
       "caption": "Cruiser III — supplier gallery view",
       "source": "https://www.1800wheelchair.com/product/cruiser-iii-35-lbs-wheelchair/",
-      "external": true
+      "external": true,
+      "resolution": {
+        "status": "unverified_until_browser_load",
+        "minimumPassed": null
+      }
     },
     {
       "src": "https://www.1800wheelchair.com/media/catalog/product/cache/df2f6ea3875c598a168c6a3718ba438c/d/r/drive-cruiser3-side.jpg",
       "alt": "Cruiser III — side view",
       "caption": "Cruiser III — side view",
       "source": "https://www.1800wheelchair.com/product/cruiser-iii-35-lbs-wheelchair/",
-      "external": true
+      "external": true,
+      "resolution": {
+        "status": "unverified_until_browser_load",
+        "minimumPassed": null
+      }
     },
     {
       "src": "https://www.1800wheelchair.com/media/catalog/product/cache/df2f6ea3875c598a168c6a3718ba438c/d/r/drive-cruiser3-fold.jpg",
       "alt": "Cruiser III — folded frame",
       "caption": "Cruiser III — folded frame",
       "source": "https://www.1800wheelchair.com/product/cruiser-iii-35-lbs-wheelchair/",
-      "external": true
+      "external": true,
+      "resolution": {
+        "status": "unverified_until_browser_load",
+        "minimumPassed": null
+      }
     },
     {
       "src": "https://mobileimages.lowes.com/productimages/b229b37f-99ce-4b5a-9fc2-8c539f41dd41/10072833.jpg?size=pdhism",
       "alt": "Drive Cruiser III K318DDA-SF — retailer product view",
       "caption": "Drive Cruiser III — retailer product view",
       "source": "https://www.lowes.com/pd/Drive-Medical-Cruiser-III-Light-Weight-Wheelchair-with-Flip-Back-Removable-Arms-Desk-Arms-Swing-Away-Footrests-18-In-Seat/1000968750",
-      "external": true
+      "external": true,
+      "resolution": {
+        "status": "unverified_until_browser_load",
+        "minimumPassed": null
+      }
     }
   ],
   "cup-holder": [
     {
       "src": "/assets/medical-supply/cup-holder.jpg",
       "alt": "Sheer Living Wheelchair Cup Holder",
-      "caption": "Product photo"
+      "caption": "Product photo",
+      "resolution": {
+        "width": 1080,
+        "height": 1350,
+        "status": "verified_from_repository_jpeg_header",
+        "minimumPassed": true
+      }
     }
   ],
   "ramp": [
     {
       "src": "/assets/medical-supply/ramp.jpg",
       "alt": "Drive Portable Wheelchair Ramp",
-      "caption": "Product photo"
+      "caption": "Product photo",
+      "resolution": {
+        "width": 1080,
+        "height": 1350,
+        "status": "verified_from_repository_jpeg_header",
+        "minimumPassed": true
+      }
     },
     {
       "src": "https://www.waltonmedical.com/cdn/shop/products/stds1093.jpg?v=1497334596",
       "alt": "Drive STDS1093 — folded ramp and carry bag",
       "caption": "Drive STDS1093 — folded ramp and carry bag",
       "source": "https://www.waltonmedical.com/products/single-fold-portable-wheelchair-scooter-ramp-with-carry-handle-and-travel-bag-2-feet-long",
-      "external": true
+      "external": true,
+      "resolution": {
+        "status": "unverified_until_browser_load",
+        "minimumPassed": null
+      }
     },
     {
       "src": "https://shop.drivemedical.com/medias/STDS1093?context=bWFzdGVyfGltYWdlc3w4NDY3NXxpbWFnZS9qcGVnfGFHWmhMMmd5T0M4eE1qWTBNVFkwTURJeE9EWTFOQzlUVkVSVE1UQTVNd3w0ZmQ5YTQ4MmI4ZGZlYWI5MjAzZTdkMzUyYTNjNWVhZGM2MzczMWQ0ODZlNGU3ZDA5MzkzMDUwZDIzNThjNjk3",
       "alt": "Drive STDS1093 — Manufacturer photo 1",
       "caption": "Drive STDS1093 — Manufacturer photo 1",
       "source": "https://shop.drivemedical.com/us/en/products/mobility/wheelchairs/accessories/wheelchairscooter-ramps/p/1245-1",
-      "external": true
+      "external": true,
+      "resolution": {
+        "status": "unverified_until_browser_load",
+        "minimumPassed": null
+      }
     },
     {
       "src": "https://shop.drivemedical.com/medias/STDS1093?context=bWFzdGVyfGltYWdlc3wzNTI3ODN8aW1hZ2UvanBlZ3xhREkwTDJneVpDOHhNalkwTVRZME1ETTRNalE1TkM5VFZFUlRNVEE1TXd8ZWUzN2UyMmVhMmRjYTJmOTAyNGQxN2ZmNTAwMzkyOGZlNWQwZDZlNGQ0YjQyY2Q1OTUwZjRkZTUyNTE5MmY5NA",
       "alt": "Drive STDS1093 — Manufacturer photo 2",
       "caption": "Drive STDS1093 — Manufacturer photo 2",
       "source": "https://shop.drivemedical.com/us/en/products/mobility/wheelchairs/accessories/wheelchairscooter-ramps/p/1245-1",
-      "external": true
+      "external": true,
+      "resolution": {
+        "status": "unverified_until_browser_load",
+        "minimumPassed": null
+      }
     },
     {
       "src": "https://shop.drivemedical.com/medias/STDS1093?context=bWFzdGVyfGltYWdlc3wzMDc2Njh8aW1hZ2UvanBlZ3xhRGhoTDJnek15OHhNalkwTVRZME1EVTBOak16TkM5VFZFUlRNVEE1TXd8MGM4YzI5MmExNGZmNDM0NmMyMDE4Yjc4MzU4ZTRhMmU4Mjc1MTFmMDA0Y2RmM2RkYjExMzZkZTI2NzczOWZlYQ",
       "alt": "Drive STDS1093 — Manufacturer photo 3",
       "caption": "Drive STDS1093 — Manufacturer photo 3",
       "source": "https://shop.drivemedical.com/us/en/products/mobility/wheelchairs/accessories/wheelchairscooter-ramps/p/1245-1",
-      "external": true
+      "external": true,
+      "resolution": {
+        "status": "unverified_until_browser_load",
+        "minimumPassed": null
+      }
     }
   ],
   "mt06": [
     {
       "src": "/assets/medical-supply/mt06.jpg",
       "alt": "MT06 Electric Handbike",
-      "caption": "Product photo"
+      "caption": "Product photo",
+      "resolution": {
+        "width": 1080,
+        "height": 1350,
+        "status": "verified_from_repository_jpeg_header",
+        "minimumPassed": true
+      }
     }
   ],
   "cobra-gt4": [
     {
       "src": "/assets/medical-supply/cobra-gt4.jpg",
       "alt": "Drive Medical Cobra GT4",
-      "caption": "Product photo"
+      "caption": "Product photo",
+      "resolution": {
+        "width": 1080,
+        "height": 1350,
+        "status": "verified_from_repository_jpeg_header",
+        "minimumPassed": true
+      }
     },
     {
       "src": "https://media.drivemedical.com/rs/planbdrivemed/images/scooter-tour-cobra-outdoor.jpg",
       "alt": "Cobra GT4 — side profile",
       "caption": "Cobra GT4 — side profile",
       "source": "https://media.drivemedical.com/pm-tour-scooter-cobra.html",
-      "external": true
+      "external": true,
+      "resolution": {
+        "status": "unverified_until_browser_load",
+        "minimumPassed": null
+      }
     },
     {
       "src": "https://media.drivemedical.com/rs/planbdrivemed/images/scooter-tour-cobra-seating.jpg",
       "alt": "Cobra GT4 — captain's seat",
       "caption": "Cobra GT4 — captain's seat",
       "source": "https://media.drivemedical.com/pm-tour-scooter-cobra.html",
-      "external": true
+      "external": true,
+      "resolution": {
+        "status": "unverified_until_browser_load",
+        "minimumPassed": null
+      }
     },
     {
       "src": "https://media.drivemedical.com/rs/planbdrivemed/images/banner-cobra.jpg",
       "alt": "Cobra GT4 — headlight detail",
       "caption": "Cobra GT4 — headlight detail",
       "source": "https://media.drivemedical.com/pm-tour-scooter-cobra.html",
-      "external": true
+      "external": true,
+      "resolution": {
+        "status": "unverified_until_browser_load",
+        "minimumPassed": null
+      }
     },
     {
       "src": "https://www.everlastingmobility.com/cdn/shop/products/Untitleddesign_21_-min_5000x.jpg?v=1639161818",
       "alt": "Cobra GT4 — front suspension",
       "caption": "Cobra GT4 — front suspension",
       "source": "https://www.everlastingmobility.com/products/drive-medical-cobra-gt4-heavy-duty-scooter",
-      "external": true
+      "external": true,
+      "resolution": {
+        "status": "unverified_until_browser_load",
+        "minimumPassed": null
+      }
     },
     {
       "src": "https://www.electricwheelchairsusa.com/cdn/shop/products/DriveMedicalCobraGT4SideViewWithPassenger.jpg?v=1607481796&width=1080",
       "alt": "Cobra GT4 — Side view with rider",
       "caption": "Cobra GT4 — Side view with rider",
       "source": "https://www.electricwheelchairsusa.com/products/drive-medical-cobra-gt4-heavy-duty-power-scooter",
-      "external": true
+      "external": true,
+      "resolution": {
+        "status": "unverified_until_browser_load",
+        "minimumPassed": null
+      }
     },
     {
       "src": "https://www.electricwheelchairsusa.com/cdn/shop/products/DriveMedicalCobraGT4SpeedSettings.jpg?v=1607481796&width=1080",
       "alt": "Cobra GT4 — Speed selector",
       "caption": "Cobra GT4 — Speed selector",
       "source": "https://www.electricwheelchairsusa.com/products/drive-medical-cobra-gt4-heavy-duty-power-scooter",
-      "external": true
+      "external": true,
+      "resolution": {
+        "status": "unverified_until_browser_load",
+        "minimumPassed": null
+      }
     },
     {
       "src": "https://www.electricwheelchairsusa.com/cdn/shop/products/DriveMedicalCobraGT4Key.jpg?v=1607481796&width=1080",
       "alt": "Cobra GT4 — Ignition key",
       "caption": "Cobra GT4 — Ignition key",
       "source": "https://www.electricwheelchairsusa.com/products/drive-medical-cobra-gt4-heavy-duty-power-scooter",
-      "external": true
+      "external": true,
+      "resolution": {
+        "status": "unverified_until_browser_load",
+        "minimumPassed": null
+      }
     },
     {
       "src": "https://www.electricwheelchairsusa.com/cdn/shop/products/DriveMedicalCobraGT4ChargingPort.jpg?v=1607481796&width=1080",
       "alt": "Cobra GT4 — Charging port",
       "caption": "Cobra GT4 — Charging port",
       "source": "https://www.electricwheelchairsusa.com/products/drive-medical-cobra-gt4-heavy-duty-power-scooter",
-      "external": true
+      "external": true,
+      "resolution": {
+        "status": "unverified_until_browser_load",
+        "minimumPassed": null
+      }
     },
     {
       "src": "https://cdn.shopify.com/s/files/1/1732/6501/files/DriveMedicalCobraGT4RearSuspension_480x480.jpg?v=1607482567",
       "alt": "Cobra GT4 — rear suspension",
       "caption": "Cobra GT4 — rear suspension",
       "source": "https://www.electricwheelchairsusa.com/products/drive-medical-cobra-gt4-heavy-duty-power-scooter",
-      "external": true
+      "external": true,
+      "resolution": {
+        "status": "unverified_until_browser_load",
+        "minimumPassed": null
+      }
     },
     {
       "src": "https://cdn.shopify.com/s/files/1/1732/6501/files/DriveMedicalCobraGT4RearTurnSignal_480x480.jpg?v=1607483168",
       "alt": "Cobra GT4 — rear indicator",
       "caption": "Cobra GT4 — rear indicator",
       "source": "https://www.electricwheelchairsusa.com/products/drive-medical-cobra-gt4-heavy-duty-power-scooter",
-      "external": true
+      "external": true,
+      "resolution": {
+        "status": "unverified_until_browser_load",
+        "minimumPassed": null
+      }
     }
   ],
   "es04": [
     {
       "src": "/assets/medical-supply/es04.jpg",
       "alt": "ES04 Four-Wheel Mobility Scooter",
-      "caption": "Product photo"
+      "caption": "Product photo",
+      "resolution": {
+        "width": 1080,
+        "height": 1350,
+        "status": "verified_from_repository_jpeg_header",
+        "minimumPassed": true
+      }
     }
   ],
   "yellowdrive": [
     {
       "src": "/assets/medical-supply/yellowdrive.jpg",
       "alt": "YellowDrive Aluminum Power Wheelchair",
-      "caption": "Product photo"
+      "caption": "Product photo",
+      "resolution": {
+        "width": 1080,
+        "height": 1350,
+        "status": "verified_from_repository_jpeg_header",
+        "minimumPassed": true
+      }
     }
   ],
   "suction-pump": [
     {
       "src": "/assets/medical-supply/suction-pump.jpg",
       "alt": "Portable Medical Suction Pump",
-      "caption": "Product photo"
+      "caption": "Product photo",
+      "resolution": {
+        "width": 1080,
+        "height": 1350,
+        "status": "verified_from_repository_jpeg_header",
+        "minimumPassed": true
+      }
     }
   ]
 }
