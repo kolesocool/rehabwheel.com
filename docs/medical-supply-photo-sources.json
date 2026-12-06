@@ -11,20 +11,28 @@
     "mckesson-lightweight": {
       "sku": "146-K318DDA-SF",
       "sources": [
-        "https://gilgalmedical.com/products/mckesson-lightweight-wheelchair-mckesson-dual-axle-desk-length-arm-swing-away-footrest-black-upholstery-18-inch-seat-width-adult-300-lbs-weight-capacity-146-k318dda-sf"
+        "https://gilgalmedical.com/products/mckesson-lightweight-wheelchair-mckesson-dual-axle-desk-length-arm-swing-away-footrest-black-upholstery-18-inch-seat-width-adult-300-lbs-weight-capacity-146-k318dda-sf",
+        "https://www.lexiconsupply.com/products/mckesson-lightweight-wheelchair-18-inch-seat-width-3"
       ]
     },
     "cruiser-iii": {
       "sku": "K318DDA-SF",
       "sources": [
         "https://www.1800wheelchair.com/product/cruiser-iii-35-lbs-wheelchair/",
-        "https://shop.drivemedical.com/us/en/products/mobility/wheelchairs/standard-wheelchairs/cruiser-iii-wheelchair/p/K318DDA-SF"
-      ]
+        "https://shop.drivemedical.com/us/en/products/mobility/wheelchairs/standard-wheelchairs/cruiser-iii-wheelchair/p/K318DDA-SF",
+        "https://www.staples.com/Drive-Medical-Cruiser-III-Wheelchair-with-Flip-Back-Removable-Arms-Desk-Arms-Footrest-18/product_1036074"
+      ],
+      "imageCandidates": [
+        "https://www.staples-3p.com/s7/is/image/Staples/m001137023_sc7?hei=90&wid=90",
+        "https://www.staples-3p.com/s7/is/image/Staples/m007132621_sc7?hei=90&wid=90"
+      ],
+      "candidateNote": "Exact SKU listed, image links not accessible for direct verification; thumbnails only, not added to public gallery."
     },
     "cup-holder": {
       "candidateAsin": "B077C53MF8",
       "sources": [
-        "https://shoptheworld.in/sheer-living-wheelchair-cup-holder-clip-on-cup-holder-for-walker-rolla/p/b077c53mf8"
+        "https://shoptheworld.in/sheer-living-wheelchair-cup-holder-clip-on-cup-holder-for-walker-rolla/p/b077c53mf8",
+        "https://www.ubuy.co.ao/pt/product/34KOMGG-sheer-living-wheelchair-cup-holder-clip-on-cup-holder-for-walker-rollator-cup-holder-portable-universal-cup-holder-for-chair-mobility-scooter-power-ch"
       ],
       "note": "Six-image gallery indexed, direct image URLs inaccessible; confirm clamp variant."
     },
@@ -46,9 +54,12 @@
     "es04": {
       "candidateSupplier": "WHLICKS",
       "sources": [
-        "https://whlicks.net/products/travel-mobility-scooter"
+        "https://whlicks.net/products/travel-mobility-scooter",
+        "https://www.evenicemobility.com/china-suppliers-factory-four-wheeled-safety-electric-mobility-scooter-es04-reliable-portable-for-daily-use-product/"
       ],
-      "note": "Confirm exact variant before adding photos."
+      "note": "Confirm exact variant before adding photos.",
+      "candidateManufacturer": "Evenice",
+      "candidateNote": "Five gallery photos plus detail images indexed. Direct file access blocked; verify seller variant against existing catalog photo before publishing."
     },
     "yellowdrive": {
       "note": "No reliable exact manufacturer model found."
@@ -65,5 +76,9 @@
         "https://media.drivemedical.com/pm-tour-scooter-cobra.html"
       ]
     }
-  }
+  },
+  "lastReview": "2026-12-06",
+  "targetPerProduct": 10,
+  "configuredReferences": 33,
+  "remainingToMinimum": 68
 }
