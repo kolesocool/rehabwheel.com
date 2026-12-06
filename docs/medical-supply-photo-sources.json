@@ -1,0 +1,69 @@
+{
+  "purpose": "Supplier photo research; links are candidates, not proof of commercial reuse permission or ten unique working photos.",
+  "products": {
+    "mckesson-standard": {
+      "sku": "146-SSP220DDA-SF",
+      "sources": [
+        "https://mms.mckesson.com/product/1065278/McKesson-Brand-146-SSP220DDA-SF",
+        "https://gilgalmedical.com/collections/standard-manual-wheelchair/products/mckesson-wheelchair-dual-axle-desk-length-arm-swing-away-footrest-black-upholstery-20-inch-seat-width-adult-350-lbs-weight-capacity"
+      ]
+    },
+    "mckesson-lightweight": {
+      "sku": "146-K318DDA-SF",
+      "sources": [
+        "https://gilgalmedical.com/products/mckesson-lightweight-wheelchair-mckesson-dual-axle-desk-length-arm-swing-away-footrest-black-upholstery-18-inch-seat-width-adult-300-lbs-weight-capacity-146-k318dda-sf"
+      ]
+    },
+    "cruiser-iii": {
+      "sku": "K318DDA-SF",
+      "sources": [
+        "https://www.1800wheelchair.com/product/cruiser-iii-35-lbs-wheelchair/",
+        "https://shop.drivemedical.com/us/en/products/mobility/wheelchairs/standard-wheelchairs/cruiser-iii-wheelchair/p/K318DDA-SF"
+      ]
+    },
+    "cup-holder": {
+      "candidateAsin": "B077C53MF8",
+      "sources": [
+        "https://shoptheworld.in/sheer-living-wheelchair-cup-holder-clip-on-cup-holder-for-walker-rolla/p/b077c53mf8"
+      ],
+      "note": "Six-image gallery indexed, direct image URLs inaccessible; confirm clamp variant."
+    },
+    "ramp": {
+      "sku": "STDS1093",
+      "sources": [
+        "https://shop.drivemedical.com/ca/en/products/mobility/wheelchairs/accessories/wheelchairscooter-ramps/p/STDS1093?siteName=Drive+Medical+CA+Site&siteUid=ca"
+      ]
+    },
+    "mt06": {
+      "candidateManufacturer": "MIJO",
+      "sources": [
+        "https://www.mijomobility.com/",
+        "https://www.manualslib.com/manual/3943034/Mijo-Mt06.html",
+        "https://dinhthixuan.com/dau-keo-xe-lan-mijo-mt06/"
+      ],
+      "note": "Manual shared with MT05; only use specifically identified MT06 photos."
+    },
+    "es04": {
+      "candidateSupplier": "WHLICKS",
+      "sources": [
+        "https://whlicks.net/products/travel-mobility-scooter"
+      ],
+      "note": "Confirm exact variant before adding photos."
+    },
+    "yellowdrive": {
+      "note": "No reliable exact manufacturer model found."
+    },
+    "suction-pump": {
+      "candidateModel": "Drive 18600",
+      "sources": [
+        "https://shop.drivemedical.com/us/en/products/respiratory/suction-therapy/suction-machines/heavy-duty-suction-machine/heavy-duty-suction-machine/p/18600"
+      ],
+      "note": "Do not represent candidate model as exact SKU until verified."
+    },
+    "cobra-gt4": {
+      "sources": [
+        "https://media.drivemedical.com/pm-tour-scooter-cobra.html"
+      ]
+    }
+  }
+}
