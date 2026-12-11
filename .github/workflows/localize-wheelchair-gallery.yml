@@ -1,0 +1,82 @@
+name: Localize wheelchair gallery photographs
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/localize-wheelchair-gallery.yml'
+permissions:
+  contents: write
+concurrency:
+  group: wheelchair-gallery-localization
+  cancel-in-progress: false
+jobs:
+  localize:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install Pillow
+      - name: Download and validate original product photos
+        shell: bash
+        run: |
+          python - <<'PY'
+          import html, io, re, pathlib, urllib.request, time
+          from PIL import Image
+          path = pathlib.Path('legmaker.html')
+          page = path.read_text()
+          pattern = re.compile(r'(<figure class="rw-wc-photo"><img src=")([^"]+)(" alt="([^"]+)")')
+          matches = list(pattern.finditer(page))
+          if len(matches) != 10:
+              raise RuntimeError(f'Expected ten gallery cards, found {len(matches)}')
+          dest = pathlib.Path('assets/wheelchairs')
+          dest.mkdir(parents=True, exist_ok=True)
+          replacements = []
+          for m in matches:
+              url = html.unescape(m.group(2))
+              if not url.startswith('https://'):
+                  if not (pathlib.Path(url.lstrip('/'))).is_file():
+                      raise RuntimeError(f'Missing local image {url}')
+                  continue
+              slug = re.sub(r'[^a-z0-9]+', '-', m.group(4).lower().replace(' wheelchair product photograph', '')).strip('-')
+              for attempt in range(3):
+                  try:
+                      req = urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0', 'Accept': 'image/*,*/*;q=0.8'})
+                      with urllib.request.urlopen(req, timeout=25) as response:
+                          data = response.read(20_000_001)
+                      if len(data) > 20_000_000:
+                          raise ValueError('Image exceeds size limit')
+                      with Image.open(io.BytesIO(data)) as im:
+                          fmt = im.format
+                          w,h = im.size
+                          im.verify()
+                      if min(w,h)<100 or fmt not in ('JPEG','PNG','WEBP','GIF'):
+                          raise ValueError(f'Unexpected image {fmt} {w}x{h}')
+                      break
+                  except Exception as exc:
+                      if attempt == 2:
+                          raise RuntimeError(f'Could not download {slug}: {exc}')
+                      time.sleep(2)
+              ext = {'JPEG':'jpg','PNG':'png','WEBP':'webp','GIF':'gif'}[fmt]
+              file = dest / (slug + '.' + ext)
+              file.write_bytes(data)
+              replacements.append((m.group(2), '/' + file.as_posix()))
+              print(f'{file}: {w}x{h}, {len(data)} bytes')
+          for old,new in replacements:
+              page = page.replace('src="' + old + '"', 'src="' + new + '"', 1)
+          path.write_text(page)
+          PY
+      - name: Commit self-hosted gallery assets
+        shell: bash
+        run: |
+          git add legmaker.html assets/wheelchairs
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Host original wheelchair gallery photos locally"
+          git push origin HEAD:main
