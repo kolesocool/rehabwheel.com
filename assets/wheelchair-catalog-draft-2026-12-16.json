@@ -1,10 +1,10 @@
 {
-  "status": "24 competitive market prices and active Stripe links configured; procurement costs, stock, photo rights and public deployment unverified",
+  "status": "24 current checkout links with size ladder verified in catalog code; public deployment and procurement costs unverified",
   "asOf": "2026-12-17",
   "market": "US",
   "requestedShipping": "free US shipping subject to fulfillment verification",
   "markupRate": null,
-  "finalPriceRule": "SKU-specific competitive market price; not a fixed markup. Verify supplier cost, stock, exact configuration and delivery before fulfillment.",
+  "finalPriceRule": "Competitive market pricing with strictly ascending prices for larger seat widths within each series. Configuration and procurement costs must be confirmed before fulfillment.",
   "requiredPhotoCount": 3,
   "publicationRequirements": [
     "Verify McKesson item and manufacturer SKU mapping",
@@ -23,7 +23,7 @@
       "retailReferenceUsd": 506.99,
       "retailReferenceBasis": "Retail price reference used for live checkout; supplier inventory and procurement costs unconfirmed.",
       "actualMcKessonCostUsd": null,
-      "finalPriceUsd": 249,
+      "finalPriceUsd": 239,
       "skuConfigurationVerified": false,
       "legMakerCompatibility": "unverified",
       "photos": [],
@@ -43,18 +43,18 @@
         "mode": "live",
         "currency": "usd",
         "candidateProductId": "rw-wheelchair-835526",
-        "plannedUnitAmountCents": 24900,
-        "priceStatus": "competitive_market_price",
+        "plannedUnitAmountCents": 23900,
+        "priceStatus": "competitive_size_ladder",
         "automaticTax": true,
         "proposedTaxCode": "txcd_32080003",
         "allowedShippingCountries": [
           "US"
         ],
         "plannedShippingAmountCents": 0,
-        "paymentLinkId": "plink_1UnjkyGKvz4VmgJngNC0w9PF",
-        "paymentLinkUrl": "https://buy.stripe.com/cNicN54Z6dt06pOgFMeIw1u",
+        "paymentLinkId": "plink_1Unl25GKvz4VmgJnur6qu9Gb",
+        "paymentLinkUrl": "https://buy.stripe.com/3cI28r77eex45lKcpweIw1A",
         "status": "live_checkout_created_availability_confirmation_required",
-        "replaces": "plink_1UnjKgGKvz4VmgJn2TWT5xlP"
+        "replaces": "plink_1UnjkyGKvz4VmgJngNC0w9PF"
       },
       "manufacturerModel": "3F020220",
       "galleryReferences": [
@@ -74,7 +74,7 @@
           "status": "external_reference; permission and live rendering not verified"
         }
       ],
-      "previousPriceUsd": 659.09
+      "previousPriceUsd": 249
     },
     {
       "candidateMcKessonItem": "739308",
@@ -271,7 +271,7 @@
       "retailReferenceUsd": 431,
       "retailReferenceBasis": "Retail price reference used for live checkout; supplier inventory and procurement costs unconfirmed.",
       "actualMcKessonCostUsd": null,
-      "finalPriceUsd": 419,
+      "finalPriceUsd": 299,
       "skuConfigurationVerified": false,
       "legMakerCompatibility": "unverified",
       "photos": [],
@@ -291,18 +291,18 @@
         "mode": "live",
         "currency": "usd",
         "candidateProductId": "rw-wheelchair-524063",
-        "plannedUnitAmountCents": 41900,
-        "priceStatus": "competitive_market_price",
+        "plannedUnitAmountCents": 29900,
+        "priceStatus": "competitive_size_ladder",
         "automaticTax": true,
         "proposedTaxCode": "txcd_32080003",
         "allowedShippingCountries": [
           "US"
         ],
         "plannedShippingAmountCents": 0,
-        "paymentLinkId": "plink_1UnjjzGKvz4VmgJnCEGUA2M9",
-        "paymentLinkUrl": "https://buy.stripe.com/3cI28r9fmagOdSgblseIw1e",
+        "paymentLinkId": "plink_1Unl28GKvz4VmgJne444BII6",
+        "paymentLinkUrl": "https://buy.stripe.com/4gMfZh63a0Ge5lK9dkeIw1B",
         "status": "live_checkout_created_availability_confirmation_required",
-        "replaces": "plink_1UnjMBGKvz4VmgJn11Tdm0Kf"
+        "replaces": "plink_1UnjjzGKvz4VmgJnCEGUA2M9"
       },
       "photoSourceReferences": [
         {
@@ -333,7 +333,7 @@
           "status": "external_reference; permission and live rendering not verified"
         }
       ],
-      "previousPriceUsd": 560.3
+      "previousPriceUsd": 419
     },
     {
       "candidateMcKessonItem": "578280",
@@ -417,7 +417,7 @@
       "retailReferenceUsd": 431,
       "retailReferenceBasis": "Retail price reference used for live checkout; supplier inventory and procurement costs unconfirmed.",
       "actualMcKessonCostUsd": null,
-      "finalPriceUsd": 419,
+      "finalPriceUsd": 319,
       "skuConfigurationVerified": false,
       "legMakerCompatibility": "unverified",
       "photos": [],
@@ -437,18 +437,18 @@
         "mode": "live",
         "currency": "usd",
         "candidateProductId": "rw-wheelchair-1016584",
-        "plannedUnitAmountCents": 41900,
-        "priceStatus": "competitive_market_price",
+        "plannedUnitAmountCents": 31900,
+        "priceStatus": "competitive_size_ladder",
         "automaticTax": true,
         "proposedTaxCode": "txcd_32080003",
         "allowedShippingCountries": [
           "US"
         ],
         "plannedShippingAmountCents": 0,
-        "paymentLinkId": "plink_1UnjlLGKvz4VmgJnD2NYRYjL",
-        "paymentLinkUrl": "https://buy.stripe.com/aFa28rbnuex4dSg618eIw1z",
+        "paymentLinkId": "plink_1Unl2HGKvz4VmgJnc6x6t2o8",
+        "paymentLinkUrl": "https://buy.stripe.com/5kQ3cv77ecoW29y4X4eIw1F",
         "status": "live_checkout_created_availability_confirmation_required",
-        "replaces": "plink_1UnjKaGKvz4VmgJnzlWCKV3y"
+        "replaces": "plink_1UnjlLGKvz4VmgJnD2NYRYjL"
       },
       "manufacturerModel": "TRSX58FBFP",
       "galleryReferences": [
@@ -468,7 +468,7 @@
           "status": "external_reference; permission and live rendering not verified"
         }
       ],
-      "previousPriceUsd": 560.3
+      "previousPriceUsd": 419
     },
     {
       "candidateMcKessonItem": "944494",
@@ -552,7 +552,7 @@
       "retailReferenceUsd": 198,
       "retailReferenceBasis": "Retail price reference used for live checkout; supplier inventory and procurement costs unconfirmed.",
       "actualMcKessonCostUsd": null,
-      "finalPriceUsd": 199,
+      "finalPriceUsd": 189,
       "skuConfigurationVerified": false,
       "legMakerCompatibility": "unverified",
       "photos": [],
@@ -572,18 +572,18 @@
         "mode": "live",
         "currency": "usd",
         "candidateProductId": "rw-wheelchair-1234304",
-        "plannedUnitAmountCents": 19900,
-        "priceStatus": "competitive_market_price",
+        "plannedUnitAmountCents": 18900,
+        "priceStatus": "competitive_size_ladder",
         "automaticTax": true,
         "proposedTaxCode": "txcd_32080003",
         "allowedShippingCountries": [
           "US"
         ],
         "plannedShippingAmountCents": 0,
-        "paymentLinkId": "plink_1UnjjxGKvz4VmgJninMUxBoY",
-        "paymentLinkUrl": "https://buy.stripe.com/4gM3cv0IQcoW01qcpweIw1d",
+        "paymentLinkId": "plink_1Unl2EGKvz4VmgJnvSM8neHp",
+        "paymentLinkUrl": "https://buy.stripe.com/eVq7sL77e1Ki4hG3T0eIw1E",
         "status": "live_checkout_created_availability_confirmation_required",
-        "replaces": "plink_1UnjMFGKvz4VmgJn1HW1KSa1"
+        "replaces": "plink_1UnjjxGKvz4VmgJninMUxBoY"
       },
       "manufacturerModel": "WCK316AHDASF",
       "galleryReferences": [
@@ -603,7 +603,7 @@
           "status": "external_reference; permission and live rendering not verified"
         }
       ],
-      "previousPriceUsd": 257.4
+      "previousPriceUsd": 199
     },
     {
       "candidateMcKessonItem": "1234308",
@@ -676,7 +676,7 @@
       "retailReferenceUsd": 198,
       "retailReferenceBasis": "Retail price reference used for live checkout; supplier inventory and procurement costs unconfirmed.",
       "actualMcKessonCostUsd": null,
-      "finalPriceUsd": 199,
+      "finalPriceUsd": 209,
       "skuConfigurationVerified": false,
       "legMakerCompatibility": "unverified",
       "photos": [],
@@ -696,18 +696,18 @@
         "mode": "live",
         "currency": "usd",
         "candidateProductId": "rw-wheelchair-1234312",
-        "plannedUnitAmountCents": 19900,
-        "priceStatus": "competitive_market_price",
+        "plannedUnitAmountCents": 20900,
+        "priceStatus": "competitive_size_ladder",
         "automaticTax": true,
         "proposedTaxCode": "txcd_32080003",
         "allowedShippingCountries": [
           "US"
         ],
         "plannedShippingAmountCents": 0,
-        "paymentLinkId": "plink_1Unjk4GKvz4VmgJn4NIhUXu2",
-        "paymentLinkUrl": "https://buy.stripe.com/aFa5kDbnubkSdSgcpweIw1h",
+        "paymentLinkId": "plink_1Unl29GKvz4VmgJnuXUBgFBC",
+        "paymentLinkUrl": "https://buy.stripe.com/5kQ14nezG4WueWkfBIeIw1C",
         "status": "live_checkout_created_availability_confirmation_required",
-        "replaces": "plink_1UnjM7GKvz4VmgJnWdg5ZZFF"
+        "replaces": "plink_1Unjk4GKvz4VmgJn4NIhUXu2"
       },
       "manufacturerModel": "WCK320AHDASF",
       "galleryReferences": [
@@ -727,7 +727,7 @@
           "status": "external_reference; permission and live rendering not verified"
         }
       ],
-      "previousPriceUsd": 257.4
+      "previousPriceUsd": 199
     },
     {
       "candidateMcKessonItem": "1234326",
@@ -1177,7 +1177,7 @@
       "retailReferenceUsd": 359.57,
       "retailReferenceBasis": "Retail price reference used for live checkout; supplier inventory and procurement costs unconfirmed.",
       "actualMcKessonCostUsd": null,
-      "finalPriceUsd": 349,
+      "finalPriceUsd": 329,
       "skuConfigurationVerified": false,
       "legMakerCompatibility": "unverified",
       "photos": [],
@@ -1197,18 +1197,18 @@
         "mode": "live",
         "currency": "usd",
         "candidateProductId": "rw-wheelchair-1132035",
-        "plannedUnitAmountCents": 34900,
-        "priceStatus": "competitive_market_price",
+        "plannedUnitAmountCents": 32900,
+        "priceStatus": "competitive_size_ladder",
         "automaticTax": true,
         "proposedTaxCode": "txcd_32080003",
         "allowedShippingCountries": [
           "US"
         ],
         "plannedShippingAmountCents": 0,
-        "paymentLinkId": "plink_1UnjlHGKvz4VmgJnQom0AtZi",
-        "paymentLinkUrl": "https://buy.stripe.com/eVq7sL77e1Kig0oblseIw1x",
+        "paymentLinkId": "plink_1Unl2BGKvz4VmgJnKFECEYp4",
+        "paymentLinkUrl": "https://buy.stripe.com/bJe6oH9fmfB8cOc4X4eIw1D",
         "status": "live_checkout_created_availability_confirmation_required",
-        "replaces": "plink_1UnjKZGKvz4VmgJnKjxau9TA"
+        "replaces": "plink_1UnjlHGKvz4VmgJnQom0AtZi"
       },
       "manufacturerModel": "CX416ADFA-SF",
       "galleryReferences": [
@@ -1228,7 +1228,7 @@
           "status": "external_reference; permission and live rendering not verified"
         }
       ],
-      "previousPriceUsd": 467.45
+      "previousPriceUsd": 349
     },
     {
       "candidateMcKessonItem": "1056756",
@@ -1327,7 +1327,7 @@
       "retailReferenceUsd": 367.03,
       "retailReferenceBasis": "Retail price reference used for live checkout; supplier inventory and procurement costs unconfirmed.",
       "actualMcKessonCostUsd": null,
-      "finalPriceUsd": 289,
+      "finalPriceUsd": 369,
       "skuConfigurationVerified": false,
       "legMakerCompatibility": "unverified",
       "photos": [],
@@ -1347,18 +1347,18 @@
         "mode": "live",
         "currency": "usd",
         "candidateProductId": "rw-wheelchair-1029557",
-        "plannedUnitAmountCents": 28900,
-        "priceStatus": "competitive_market_price",
+        "plannedUnitAmountCents": 36900,
+        "priceStatus": "competitive_size_ladder",
         "automaticTax": true,
         "proposedTaxCode": "txcd_32080003",
         "allowedShippingCountries": [
           "US"
         ],
         "plannedShippingAmountCents": 0,
-        "paymentLinkId": "plink_1Unjl2GKvz4VmgJnJ47FjOj3",
-        "paymentLinkUrl": "https://buy.stripe.com/7sY8wPgHOdt0g0o89geIw1w",
+        "paymentLinkId": "plink_1Unl2SGKvz4VmgJngLZx5Znq",
+        "paymentLinkUrl": "https://buy.stripe.com/7sY14n0IQ74C5lKgFMeIw1G",
         "status": "live_checkout_created_availability_confirmation_required",
-        "replaces": "plink_1UnjKcGKvz4VmgJntiB2z2eQ"
+        "replaces": "plink_1Unjl2GKvz4VmgJnJ47FjOj3"
       },
       "manufacturerModel": "CX420ADDA-ELR",
       "galleryReferences": [
@@ -1378,7 +1378,7 @@
           "status": "external_reference; permission and live rendering not verified"
         }
       ],
-      "previousPriceUsd": 477.14
+      "previousPriceUsd": 289
     },
     {
       "candidateMcKessonItem": "875504",
@@ -1389,7 +1389,7 @@
       "retailReferenceUsd": 781.96,
       "retailReferenceBasis": "Comparable 16 inch desk-arm configuration 9XT_PTO_29154; configurable 9XT base 649.00",
       "actualMcKessonCostUsd": null,
-      "finalPriceUsd": 779,
+      "finalPriceUsd": 629,
       "skuConfigurationVerified": false,
       "legMakerCompatibility": "unverified",
       "photos": [],
@@ -1409,18 +1409,18 @@
         "mode": "live",
         "currency": "usd",
         "candidateProductId": "rw-wheelchair-875504",
-        "plannedUnitAmountCents": 77900,
-        "priceStatus": "competitive_market_price",
+        "plannedUnitAmountCents": 62900,
+        "priceStatus": "competitive_size_ladder",
         "automaticTax": true,
         "proposedTaxCode": "txcd_32080003",
         "allowedShippingCountries": [
           "US"
         ],
         "plannedShippingAmountCents": 0,
-        "paymentLinkId": "plink_1UnjlJGKvz4VmgJnHnkNO95I",
-        "paymentLinkUrl": "https://buy.stripe.com/5kQ3cv77egFceWk0GOeIw1y",
+        "paymentLinkId": "plink_1Unl2WGKvz4VmgJnEUptFU8h",
+        "paymentLinkUrl": "https://buy.stripe.com/14AaEX1MU3Sqg0o4X4eIw1I",
         "status": "live_checkout_created_availability_confirmation_required",
-        "replaces": "plink_1UnjKXGKvz4VmgJn3bGrJm67"
+        "replaces": "plink_1UnjlJGKvz4VmgJnHnkNO95I"
       },
       "manufacturerModel": "9XT (configurable)",
       "galleryReferences": [
@@ -1445,7 +1445,7 @@
           "status": "external_reference; permission and live rendering not verified"
         }
       ],
-      "previousPriceUsd": 1016.55
+      "previousPriceUsd": 779
     },
     {
       "candidateMcKessonItem": "1174770",
@@ -1518,7 +1518,7 @@
       "retailReferenceUsd": 686.84,
       "retailReferenceBasis": "Retail price reference used for live checkout; supplier inventory and procurement costs unconfirmed.",
       "actualMcKessonCostUsd": null,
-      "finalPriceUsd": 499,
+      "finalPriceUsd": 669,
       "skuConfigurationVerified": false,
       "legMakerCompatibility": "unverified",
       "photos": [],
@@ -1538,18 +1538,18 @@
         "mode": "live",
         "currency": "usd",
         "candidateProductId": "rw-wheelchair-1100227",
-        "plannedUnitAmountCents": 49900,
-        "priceStatus": "competitive_market_price",
+        "plannedUnitAmountCents": 66900,
+        "priceStatus": "competitive_size_ladder",
         "automaticTax": true,
         "proposedTaxCode": "txcd_32080003",
         "allowedShippingCountries": [
           "US"
         ],
         "plannedShippingAmountCents": 0,
-        "paymentLinkId": "plink_1UnjkuGKvz4VmgJn8vS1QzD2",
-        "paymentLinkUrl": "https://buy.stripe.com/9B67sLajqfB815u0GOeIw1s",
+        "paymentLinkId": "plink_1Unl2UGKvz4VmgJnUFj4Zixe",
+        "paymentLinkUrl": "https://buy.stripe.com/eVqeVd2QYgFc6pO4X4eIw1H",
         "status": "live_checkout_created_availability_confirmation_required",
-        "replaces": "plink_1UnjKnGKvz4VmgJnkRr6WZBo"
+        "replaces": "plink_1UnjkuGKvz4VmgJn8vS1QzD2"
       },
       "manufacturerModel": "9XT_PTO_33131",
       "galleryReferences": [
@@ -1569,7 +1569,7 @@
           "status": "external_reference; permission and live rendering not verified"
         }
       ],
-      "previousPriceUsd": 892.9
+      "previousPriceUsd": 499
     }
   ],
   "minimumMarkupRate": null
