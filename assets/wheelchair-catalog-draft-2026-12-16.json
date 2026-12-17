@@ -39,7 +39,23 @@
       ],
       "checkoutEnabled": false,
       "publishReady": false,
-      "illustrativePricePlus45PercentUsd": null
+      "illustrativePricePlus45PercentUsd": null,
+      "stripeCheckout": {
+        "mode": "live",
+        "currency": "usd",
+        "candidateProductId": "rw-wheelchair-835526",
+        "plannedUnitAmountCents": null,
+        "priceStatus": "indicative_only",
+        "automaticTax": true,
+        "proposedTaxCode": "txcd_32080003",
+        "allowedShippingCountries": [
+          "US"
+        ],
+        "plannedShippingAmountCents": 0,
+        "paymentLinkId": null,
+        "paymentLinkUrl": null,
+        "status": "pending verification and tax category confirmation"
+      }
     },
     {
       "candidateMcKessonItem": "739308",
@@ -66,7 +82,23 @@
       ],
       "checkoutEnabled": false,
       "publishReady": false,
-      "illustrativePricePlus45PercentUsd": 524.69
+      "illustrativePricePlus45PercentUsd": 524.69,
+      "stripeCheckout": {
+        "mode": "live",
+        "currency": "usd",
+        "candidateProductId": "rw-wheelchair-739308",
+        "plannedUnitAmountCents": 52469,
+        "priceStatus": "indicative_only",
+        "automaticTax": true,
+        "proposedTaxCode": "txcd_32080003",
+        "allowedShippingCountries": [
+          "US"
+        ],
+        "plannedShippingAmountCents": 0,
+        "paymentLinkId": null,
+        "paymentLinkUrl": null,
+        "status": "pending verification and tax category confirmation"
+      }
     },
     {
       "candidateMcKessonItem": "773687",
@@ -93,7 +125,23 @@
       ],
       "checkoutEnabled": false,
       "publishReady": false,
-      "illustrativePricePlus45PercentUsd": 524.69
+      "illustrativePricePlus45PercentUsd": 524.69,
+      "stripeCheckout": {
+        "mode": "live",
+        "currency": "usd",
+        "candidateProductId": "rw-wheelchair-773687",
+        "plannedUnitAmountCents": 52469,
+        "priceStatus": "indicative_only",
+        "automaticTax": true,
+        "proposedTaxCode": "txcd_32080003",
+        "allowedShippingCountries": [
+          "US"
+        ],
+        "plannedShippingAmountCents": 0,
+        "paymentLinkId": null,
+        "paymentLinkUrl": null,
+        "status": "pending verification and tax category confirmation"
+      }
     },
     {
       "candidateMcKessonItem": "784379",
@@ -120,7 +168,23 @@
       ],
       "checkoutEnabled": false,
       "publishReady": false,
-      "illustrativePricePlus45PercentUsd": null
+      "illustrativePricePlus45PercentUsd": null,
+      "stripeCheckout": {
+        "mode": "live",
+        "currency": "usd",
+        "candidateProductId": "rw-wheelchair-784379",
+        "plannedUnitAmountCents": null,
+        "priceStatus": "indicative_only",
+        "automaticTax": true,
+        "proposedTaxCode": "txcd_32080003",
+        "allowedShippingCountries": [
+          "US"
+        ],
+        "plannedShippingAmountCents": 0,
+        "paymentLinkId": null,
+        "paymentLinkUrl": null,
+        "status": "pending verification and tax category confirmation"
+      }
     },
     {
       "candidateMcKessonItem": "524063",
@@ -147,7 +211,29 @@
       ],
       "checkoutEnabled": false,
       "publishReady": false,
-      "illustrativePricePlus45PercentUsd": 624.95
+      "illustrativePricePlus45PercentUsd": 624.95,
+      "stripeCheckout": {
+        "mode": "live",
+        "currency": "usd",
+        "candidateProductId": "rw-wheelchair-524063",
+        "plannedUnitAmountCents": 62495,
+        "priceStatus": "indicative_only",
+        "automaticTax": true,
+        "proposedTaxCode": "txcd_32080003",
+        "allowedShippingCountries": [
+          "US"
+        ],
+        "plannedShippingAmountCents": 0,
+        "paymentLinkId": null,
+        "paymentLinkUrl": null,
+        "status": "pending verification and tax category confirmation"
+      },
+      "photoSourceReferences": [
+        {
+          "url": "https://imgcdn.mckesson.com/CumulusWeb/Images/Original_Image/524063.jpg",
+          "status": "supplier image link previously identified; file and usage rights unverified"
+        }
+      ]
     },
     {
       "candidateMcKessonItem": "578280",
@@ -174,7 +260,29 @@
       ],
       "checkoutEnabled": false,
       "publishReady": false,
-      "illustrativePricePlus45PercentUsd": 624.95
+      "illustrativePricePlus45PercentUsd": 624.95,
+      "stripeCheckout": {
+        "mode": "live",
+        "currency": "usd",
+        "candidateProductId": "rw-wheelchair-578280",
+        "plannedUnitAmountCents": 62495,
+        "priceStatus": "indicative_only",
+        "automaticTax": true,
+        "proposedTaxCode": "txcd_32080003",
+        "allowedShippingCountries": [
+          "US"
+        ],
+        "plannedShippingAmountCents": 0,
+        "paymentLinkId": null,
+        "paymentLinkUrl": null,
+        "status": "pending verification and tax category confirmation"
+      },
+      "photoSourceReferences": [
+        {
+          "url": "https://imgcdn.mckesson.com/CumulusWeb/Images/Original_Image/578280.jpg",
+          "status": "supplier image link previously identified; file and usage rights unverified"
+        }
+      ]
     },
     {
       "candidateMcKessonItem": "1016584",
@@ -201,7 +309,23 @@
       ],
       "checkoutEnabled": false,
       "publishReady": false,
-      "illustrativePricePlus45PercentUsd": 624.95
+      "illustrativePricePlus45PercentUsd": 624.95,
+      "stripeCheckout": {
+        "mode": "live",
+        "currency": "usd",
+        "candidateProductId": "rw-wheelchair-1016584",
+        "plannedUnitAmountCents": 62495,
+        "priceStatus": "indicative_only",
+        "automaticTax": true,
+        "proposedTaxCode": "txcd_32080003",
+        "allowedShippingCountries": [
+          "US"
+        ],
+        "plannedShippingAmountCents": 0,
+        "paymentLinkId": null,
+        "paymentLinkUrl": null,
+        "status": "pending verification and tax category confirmation"
+      }
     },
     {
       "candidateMcKessonItem": "944494",
@@ -228,7 +352,29 @@
       ],
       "checkoutEnabled": false,
       "publishReady": false,
-      "illustrativePricePlus45PercentUsd": 624.95
+      "illustrativePricePlus45PercentUsd": 624.95,
+      "stripeCheckout": {
+        "mode": "live",
+        "currency": "usd",
+        "candidateProductId": "rw-wheelchair-944494",
+        "plannedUnitAmountCents": 62495,
+        "priceStatus": "indicative_only",
+        "automaticTax": true,
+        "proposedTaxCode": "txcd_32080003",
+        "allowedShippingCountries": [
+          "US"
+        ],
+        "plannedShippingAmountCents": 0,
+        "paymentLinkId": null,
+        "paymentLinkUrl": null,
+        "status": "pending verification and tax category confirmation"
+      },
+      "photoSourceReferences": [
+        {
+          "url": "https://imgcdn.mckesson.com/CumulusWeb/Images/Original_Image/944494_left.jpg",
+          "status": "supplier image link previously identified; file and usage rights unverified"
+        }
+      ]
     },
     {
       "candidateMcKessonItem": "1234304",
@@ -255,7 +401,23 @@
       ],
       "checkoutEnabled": false,
       "publishReady": false,
-      "illustrativePricePlus45PercentUsd": 287.1
+      "illustrativePricePlus45PercentUsd": 287.1,
+      "stripeCheckout": {
+        "mode": "live",
+        "currency": "usd",
+        "candidateProductId": "rw-wheelchair-1234304",
+        "plannedUnitAmountCents": 28710,
+        "priceStatus": "indicative_only",
+        "automaticTax": true,
+        "proposedTaxCode": "txcd_32080003",
+        "allowedShippingCountries": [
+          "US"
+        ],
+        "plannedShippingAmountCents": 0,
+        "paymentLinkId": null,
+        "paymentLinkUrl": null,
+        "status": "pending verification and tax category confirmation"
+      }
     },
     {
       "candidateMcKessonItem": "1234308",
@@ -282,7 +444,23 @@
       ],
       "checkoutEnabled": false,
       "publishReady": false,
-      "illustrativePricePlus45PercentUsd": 287.1
+      "illustrativePricePlus45PercentUsd": 287.1,
+      "stripeCheckout": {
+        "mode": "live",
+        "currency": "usd",
+        "candidateProductId": "rw-wheelchair-1234308",
+        "plannedUnitAmountCents": 28710,
+        "priceStatus": "indicative_only",
+        "automaticTax": true,
+        "proposedTaxCode": "txcd_32080003",
+        "allowedShippingCountries": [
+          "US"
+        ],
+        "plannedShippingAmountCents": 0,
+        "paymentLinkId": null,
+        "paymentLinkUrl": null,
+        "status": "pending verification and tax category confirmation"
+      }
     },
     {
       "candidateMcKessonItem": "1234312",
@@ -309,7 +487,23 @@
       ],
       "checkoutEnabled": false,
       "publishReady": false,
-      "illustrativePricePlus45PercentUsd": 287.1
+      "illustrativePricePlus45PercentUsd": 287.1,
+      "stripeCheckout": {
+        "mode": "live",
+        "currency": "usd",
+        "candidateProductId": "rw-wheelchair-1234312",
+        "plannedUnitAmountCents": 28710,
+        "priceStatus": "indicative_only",
+        "automaticTax": true,
+        "proposedTaxCode": "txcd_32080003",
+        "allowedShippingCountries": [
+          "US"
+        ],
+        "plannedShippingAmountCents": 0,
+        "paymentLinkId": null,
+        "paymentLinkUrl": null,
+        "status": "pending verification and tax category confirmation"
+      }
     },
     {
       "candidateMcKessonItem": "1234326",
@@ -336,7 +530,23 @@
       ],
       "checkoutEnabled": false,
       "publishReady": false,
-      "illustrativePricePlus45PercentUsd": 546.15
+      "illustrativePricePlus45PercentUsd": 546.15,
+      "stripeCheckout": {
+        "mode": "live",
+        "currency": "usd",
+        "candidateProductId": "rw-wheelchair-1234326",
+        "plannedUnitAmountCents": 54615,
+        "priceStatus": "indicative_only",
+        "automaticTax": true,
+        "proposedTaxCode": "txcd_32080003",
+        "allowedShippingCountries": [
+          "US"
+        ],
+        "plannedShippingAmountCents": 0,
+        "paymentLinkId": null,
+        "paymentLinkUrl": null,
+        "status": "pending verification and tax category confirmation"
+      }
     },
     {
       "candidateMcKessonItem": "1234327",
@@ -363,7 +573,23 @@
       ],
       "checkoutEnabled": false,
       "publishReady": false,
-      "illustrativePricePlus45PercentUsd": 546.15
+      "illustrativePricePlus45PercentUsd": 546.15,
+      "stripeCheckout": {
+        "mode": "live",
+        "currency": "usd",
+        "candidateProductId": "rw-wheelchair-1234327",
+        "plannedUnitAmountCents": 54615,
+        "priceStatus": "indicative_only",
+        "automaticTax": true,
+        "proposedTaxCode": "txcd_32080003",
+        "allowedShippingCountries": [
+          "US"
+        ],
+        "plannedShippingAmountCents": 0,
+        "paymentLinkId": null,
+        "paymentLinkUrl": null,
+        "status": "pending verification and tax category confirmation"
+      }
     },
     {
       "candidateMcKessonItem": "1234330",
@@ -390,7 +616,23 @@
       ],
       "checkoutEnabled": false,
       "publishReady": false,
-      "illustrativePricePlus45PercentUsd": 565.72
+      "illustrativePricePlus45PercentUsd": 565.72,
+      "stripeCheckout": {
+        "mode": "live",
+        "currency": "usd",
+        "candidateProductId": "rw-wheelchair-1234330",
+        "plannedUnitAmountCents": 56572,
+        "priceStatus": "indicative_only",
+        "automaticTax": true,
+        "proposedTaxCode": "txcd_32080003",
+        "allowedShippingCountries": [
+          "US"
+        ],
+        "plannedShippingAmountCents": 0,
+        "paymentLinkId": null,
+        "paymentLinkUrl": null,
+        "status": "pending verification and tax category confirmation"
+      }
     },
     {
       "candidateMcKessonItem": "1281836",
@@ -417,7 +659,23 @@
       ],
       "checkoutEnabled": false,
       "publishReady": false,
-      "illustrativePricePlus45PercentUsd": 514.83
+      "illustrativePricePlus45PercentUsd": 514.83,
+      "stripeCheckout": {
+        "mode": "live",
+        "currency": "usd",
+        "candidateProductId": "rw-wheelchair-1281836",
+        "plannedUnitAmountCents": 51483,
+        "priceStatus": "indicative_only",
+        "automaticTax": true,
+        "proposedTaxCode": "txcd_32080003",
+        "allowedShippingCountries": [
+          "US"
+        ],
+        "plannedShippingAmountCents": 0,
+        "paymentLinkId": null,
+        "paymentLinkUrl": null,
+        "status": "pending verification and tax category confirmation"
+      }
     },
     {
       "candidateMcKessonItem": "1281835",
@@ -444,7 +702,23 @@
       ],
       "checkoutEnabled": false,
       "publishReady": false,
-      "illustrativePricePlus45PercentUsd": 528.53
+      "illustrativePricePlus45PercentUsd": 528.53,
+      "stripeCheckout": {
+        "mode": "live",
+        "currency": "usd",
+        "candidateProductId": "rw-wheelchair-1281835",
+        "plannedUnitAmountCents": 52853,
+        "priceStatus": "indicative_only",
+        "automaticTax": true,
+        "proposedTaxCode": "txcd_32080003",
+        "allowedShippingCountries": [
+          "US"
+        ],
+        "plannedShippingAmountCents": 0,
+        "paymentLinkId": null,
+        "paymentLinkUrl": null,
+        "status": "pending verification and tax category confirmation"
+      }
     },
     {
       "candidateMcKessonItem": "733713",
@@ -471,7 +745,23 @@
       ],
       "checkoutEnabled": false,
       "publishReady": false,
-      "illustrativePricePlus45PercentUsd": 250.51
+      "illustrativePricePlus45PercentUsd": 250.51,
+      "stripeCheckout": {
+        "mode": "live",
+        "currency": "usd",
+        "candidateProductId": "rw-wheelchair-733713",
+        "plannedUnitAmountCents": 25051,
+        "priceStatus": "indicative_only",
+        "automaticTax": true,
+        "proposedTaxCode": "txcd_32080003",
+        "allowedShippingCountries": [
+          "US"
+        ],
+        "plannedShippingAmountCents": 0,
+        "paymentLinkId": null,
+        "paymentLinkUrl": null,
+        "status": "pending verification and tax category confirmation"
+      }
     },
     {
       "candidateMcKessonItem": "1048741",
@@ -498,7 +788,23 @@
       ],
       "checkoutEnabled": false,
       "publishReady": false,
-      "illustrativePricePlus45PercentUsd": 330.97
+      "illustrativePricePlus45PercentUsd": 330.97,
+      "stripeCheckout": {
+        "mode": "live",
+        "currency": "usd",
+        "candidateProductId": "rw-wheelchair-1048741",
+        "plannedUnitAmountCents": 33097,
+        "priceStatus": "indicative_only",
+        "automaticTax": true,
+        "proposedTaxCode": "txcd_32080003",
+        "allowedShippingCountries": [
+          "US"
+        ],
+        "plannedShippingAmountCents": 0,
+        "paymentLinkId": null,
+        "paymentLinkUrl": null,
+        "status": "pending verification and tax category confirmation"
+      }
     },
     {
       "candidateMcKessonItem": "1132035",
@@ -525,7 +831,23 @@
       ],
       "checkoutEnabled": false,
       "publishReady": false,
-      "illustrativePricePlus45PercentUsd": 495.41
+      "illustrativePricePlus45PercentUsd": 495.41,
+      "stripeCheckout": {
+        "mode": "live",
+        "currency": "usd",
+        "candidateProductId": "rw-wheelchair-1132035",
+        "plannedUnitAmountCents": 49541,
+        "priceStatus": "indicative_only",
+        "automaticTax": true,
+        "proposedTaxCode": "txcd_32080003",
+        "allowedShippingCountries": [
+          "US"
+        ],
+        "plannedShippingAmountCents": 0,
+        "paymentLinkId": null,
+        "paymentLinkUrl": null,
+        "status": "pending verification and tax category confirmation"
+      }
     },
     {
       "candidateMcKessonItem": "1056756",
@@ -552,7 +874,29 @@
       ],
       "checkoutEnabled": false,
       "publishReady": false,
-      "illustrativePricePlus45PercentUsd": 503.26
+      "illustrativePricePlus45PercentUsd": 503.26,
+      "stripeCheckout": {
+        "mode": "live",
+        "currency": "usd",
+        "candidateProductId": "rw-wheelchair-1056756",
+        "plannedUnitAmountCents": 50326,
+        "priceStatus": "indicative_only",
+        "automaticTax": true,
+        "proposedTaxCode": "txcd_32080003",
+        "allowedShippingCountries": [
+          "US"
+        ],
+        "plannedShippingAmountCents": 0,
+        "paymentLinkId": null,
+        "paymentLinkUrl": null,
+        "status": "pending verification and tax category confirmation"
+      },
+      "photoSourceReferences": [
+        {
+          "url": "https://shop.drivemedical.com/us/en/products/mobility/wheelchairs/standard-wheelchairs/cruiser-x4-wheelchair/p/CX418ADDA-SF",
+          "status": "manufacturer gallery reference; individual photo licensing and supplier SKU mapping pending"
+        }
+      ]
     },
     {
       "candidateMcKessonItem": "1029557",
@@ -579,7 +923,23 @@
       ],
       "checkoutEnabled": false,
       "publishReady": false,
-      "illustrativePricePlus45PercentUsd": null
+      "illustrativePricePlus45PercentUsd": null,
+      "stripeCheckout": {
+        "mode": "live",
+        "currency": "usd",
+        "candidateProductId": "rw-wheelchair-1029557",
+        "plannedUnitAmountCents": null,
+        "priceStatus": "indicative_only",
+        "automaticTax": true,
+        "proposedTaxCode": "txcd_32080003",
+        "allowedShippingCountries": [
+          "US"
+        ],
+        "plannedShippingAmountCents": 0,
+        "paymentLinkId": null,
+        "paymentLinkUrl": null,
+        "status": "pending verification and tax category confirmation"
+      }
     },
     {
       "candidateMcKessonItem": "875504",
@@ -606,7 +966,23 @@
       ],
       "checkoutEnabled": false,
       "publishReady": false,
-      "illustrativePricePlus45PercentUsd": 941.05
+      "illustrativePricePlus45PercentUsd": 941.05,
+      "stripeCheckout": {
+        "mode": "live",
+        "currency": "usd",
+        "candidateProductId": "rw-wheelchair-875504",
+        "plannedUnitAmountCents": 94105,
+        "priceStatus": "indicative_only",
+        "automaticTax": true,
+        "proposedTaxCode": "txcd_32080003",
+        "allowedShippingCountries": [
+          "US"
+        ],
+        "plannedShippingAmountCents": 0,
+        "paymentLinkId": null,
+        "paymentLinkUrl": null,
+        "status": "pending verification and tax category confirmation"
+      }
     },
     {
       "candidateMcKessonItem": "1174770",
@@ -633,7 +1009,23 @@
       ],
       "checkoutEnabled": false,
       "publishReady": false,
-      "illustrativePricePlus45PercentUsd": 941.05
+      "illustrativePricePlus45PercentUsd": 941.05,
+      "stripeCheckout": {
+        "mode": "live",
+        "currency": "usd",
+        "candidateProductId": "rw-wheelchair-1174770",
+        "plannedUnitAmountCents": 94105,
+        "priceStatus": "indicative_only",
+        "automaticTax": true,
+        "proposedTaxCode": "txcd_32080003",
+        "allowedShippingCountries": [
+          "US"
+        ],
+        "plannedShippingAmountCents": 0,
+        "paymentLinkId": null,
+        "paymentLinkUrl": null,
+        "status": "pending verification and tax category confirmation"
+      }
     },
     {
       "candidateMcKessonItem": "1100227",
@@ -660,7 +1052,23 @@
       ],
       "checkoutEnabled": false,
       "publishReady": false,
-      "illustrativePricePlus45PercentUsd": 941.05
+      "illustrativePricePlus45PercentUsd": 941.05,
+      "stripeCheckout": {
+        "mode": "live",
+        "currency": "usd",
+        "candidateProductId": "rw-wheelchair-1100227",
+        "plannedUnitAmountCents": 94105,
+        "priceStatus": "indicative_only",
+        "automaticTax": true,
+        "proposedTaxCode": "txcd_32080003",
+        "allowedShippingCountries": [
+          "US"
+        ],
+        "plannedShippingAmountCents": 0,
+        "paymentLinkId": null,
+        "paymentLinkUrl": null,
+        "status": "pending verification and tax category confirmation"
+      }
     }
   ],
   "minimumMarkupRate": 0.45
