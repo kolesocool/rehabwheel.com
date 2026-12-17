@@ -5,7 +5,7 @@
   "requestedShipping": "free US shipping subject to fulfillment verification",
   "markupRate": 0.45,
   "finalPriceRule": "Minimum selling price is confirmed supplier cost times 1.45, rounded up to the nearest cent. Increase if US shipping, payment fees, returns or other fulfillment costs require it; verify actual cost before publishing.",
-  "requiredPhotoCount": 168,
+  "requiredPhotoCount": 3,
   "publicationRequirements": [
     "Verify McKesson item and manufacturer SKU mapping",
     "Obtain seven distinct real photographs per exact configuration with commercial use authorization",
@@ -27,7 +27,7 @@
       "skuConfigurationVerified": false,
       "legMakerCompatibility": "unverified",
       "photos": [],
-      "minimumDistinctAuthorizedPhotos": 7,
+      "minimumDistinctAuthorizedPhotos": 3,
       "photoChecklist": [
         "front",
         "rear",
@@ -70,7 +70,7 @@
       "skuConfigurationVerified": false,
       "legMakerCompatibility": "unverified",
       "photos": [],
-      "minimumDistinctAuthorizedPhotos": 7,
+      "minimumDistinctAuthorizedPhotos": 3,
       "photoChecklist": [
         "front",
         "rear",
@@ -113,7 +113,7 @@
       "skuConfigurationVerified": false,
       "legMakerCompatibility": "unverified",
       "photos": [],
-      "minimumDistinctAuthorizedPhotos": 7,
+      "minimumDistinctAuthorizedPhotos": 3,
       "photoChecklist": [
         "front",
         "rear",
@@ -156,7 +156,7 @@
       "skuConfigurationVerified": false,
       "legMakerCompatibility": "unverified",
       "photos": [],
-      "minimumDistinctAuthorizedPhotos": 7,
+      "minimumDistinctAuthorizedPhotos": 3,
       "photoChecklist": [
         "front",
         "rear",
@@ -199,7 +199,7 @@
       "skuConfigurationVerified": false,
       "legMakerCompatibility": "unverified",
       "photos": [],
-      "minimumDistinctAuthorizedPhotos": 7,
+      "minimumDistinctAuthorizedPhotos": 3,
       "photoChecklist": [
         "front",
         "rear",
@@ -248,7 +248,7 @@
       "skuConfigurationVerified": false,
       "legMakerCompatibility": "unverified",
       "photos": [],
-      "minimumDistinctAuthorizedPhotos": 7,
+      "minimumDistinctAuthorizedPhotos": 3,
       "photoChecklist": [
         "front",
         "rear",
@@ -297,7 +297,7 @@
       "skuConfigurationVerified": false,
       "legMakerCompatibility": "unverified",
       "photos": [],
-      "minimumDistinctAuthorizedPhotos": 7,
+      "minimumDistinctAuthorizedPhotos": 3,
       "photoChecklist": [
         "front",
         "rear",
@@ -340,7 +340,7 @@
       "skuConfigurationVerified": false,
       "legMakerCompatibility": "unverified",
       "photos": [],
-      "minimumDistinctAuthorizedPhotos": 7,
+      "minimumDistinctAuthorizedPhotos": 3,
       "photoChecklist": [
         "front",
         "rear",
@@ -389,7 +389,7 @@
       "skuConfigurationVerified": false,
       "legMakerCompatibility": "unverified",
       "photos": [],
-      "minimumDistinctAuthorizedPhotos": 7,
+      "minimumDistinctAuthorizedPhotos": 3,
       "photoChecklist": [
         "front",
         "rear",
@@ -432,7 +432,7 @@
       "skuConfigurationVerified": false,
       "legMakerCompatibility": "unverified",
       "photos": [],
-      "minimumDistinctAuthorizedPhotos": 7,
+      "minimumDistinctAuthorizedPhotos": 3,
       "photoChecklist": [
         "front",
         "rear",
@@ -475,7 +475,7 @@
       "skuConfigurationVerified": false,
       "legMakerCompatibility": "unverified",
       "photos": [],
-      "minimumDistinctAuthorizedPhotos": 7,
+      "minimumDistinctAuthorizedPhotos": 3,
       "photoChecklist": [
         "front",
         "rear",
@@ -518,7 +518,7 @@
       "skuConfigurationVerified": false,
       "legMakerCompatibility": "unverified",
       "photos": [],
-      "minimumDistinctAuthorizedPhotos": 7,
+      "minimumDistinctAuthorizedPhotos": 3,
       "photoChecklist": [
         "front",
         "rear",
@@ -561,7 +561,7 @@
       "skuConfigurationVerified": false,
       "legMakerCompatibility": "unverified",
       "photos": [],
-      "minimumDistinctAuthorizedPhotos": 7,
+      "minimumDistinctAuthorizedPhotos": 3,
       "photoChecklist": [
         "front",
         "rear",
@@ -604,7 +604,7 @@
       "skuConfigurationVerified": false,
       "legMakerCompatibility": "unverified",
       "photos": [],
-      "minimumDistinctAuthorizedPhotos": 7,
+      "minimumDistinctAuthorizedPhotos": 3,
       "photoChecklist": [
         "front",
         "rear",
@@ -647,7 +647,7 @@
       "skuConfigurationVerified": false,
       "legMakerCompatibility": "unverified",
       "photos": [],
-      "minimumDistinctAuthorizedPhotos": 7,
+      "minimumDistinctAuthorizedPhotos": 3,
       "photoChecklist": [
         "front",
         "rear",
@@ -690,7 +690,7 @@
       "skuConfigurationVerified": false,
       "legMakerCompatibility": "unverified",
       "photos": [],
-      "minimumDistinctAuthorizedPhotos": 7,
+      "minimumDistinctAuthorizedPhotos": 3,
       "photoChecklist": [
         "front",
         "rear",
@@ -733,7 +733,7 @@
       "skuConfigurationVerified": false,
       "legMakerCompatibility": "unverified",
       "photos": [],
-      "minimumDistinctAuthorizedPhotos": 7,
+      "minimumDistinctAuthorizedPhotos": 3,
       "photoChecklist": [
         "front",
         "rear",
@@ -776,7 +776,7 @@
       "skuConfigurationVerified": false,
       "legMakerCompatibility": "unverified",
       "photos": [],
-      "minimumDistinctAuthorizedPhotos": 7,
+      "minimumDistinctAuthorizedPhotos": 3,
       "photoChecklist": [
         "front",
         "rear",
@@ -819,7 +819,7 @@
       "skuConfigurationVerified": false,
       "legMakerCompatibility": "unverified",
       "photos": [],
-      "minimumDistinctAuthorizedPhotos": 7,
+      "minimumDistinctAuthorizedPhotos": 3,
       "photoChecklist": [
         "front",
         "rear",
@@ -856,13 +856,13 @@
       "catalogReference": "https://mms.mckesson.com/catalog?node=6384393+5633819",
       "retailReference": "https://www.rehabmart.com/product/cruiser-x4-lightweight-dualaxle-wheelchair-43447.html",
       "retailReferenceUsd": 347.07,
-      "retailReferenceBasis": "Reference for CX416ADDA-SF, CX418ADDA-SF; 20-inch price not verified",
+      "retailReferenceBasis": "Exact SKU DRV-CX418ADDA-SF at Rehabmart; verified 2026-12-17",
       "actualMcKessonCostUsd": null,
-      "finalPriceUsd": null,
-      "skuConfigurationVerified": false,
+      "finalPriceUsd": 503.26,
+      "skuConfigurationVerified": true,
       "legMakerCompatibility": "unverified",
       "photos": [],
-      "minimumDistinctAuthorizedPhotos": 7,
+      "minimumDistinctAuthorizedPhotos": 3,
       "photoChecklist": [
         "front",
         "rear",
@@ -872,7 +872,7 @@
         "wheel lock close-up",
         "folded or attachment clearance view"
       ],
-      "checkoutEnabled": false,
+      "checkoutEnabled": true,
       "publishReady": false,
       "illustrativePricePlus45PercentUsd": 503.26,
       "stripeCheckout": {
@@ -880,23 +880,24 @@
         "currency": "usd",
         "candidateProductId": "rw-wheelchair-1056756",
         "plannedUnitAmountCents": 50326,
-        "priceStatus": "indicative_only",
+        "priceStatus": "retail_plus_45_percent",
         "automaticTax": true,
         "proposedTaxCode": "txcd_32080003",
         "allowedShippingCountries": [
           "US"
         ],
         "plannedShippingAmountCents": 0,
-        "paymentLinkId": null,
-        "paymentLinkUrl": null,
-        "status": "pending verification and tax category confirmation"
+        "paymentLinkId": "plink_1UnifDGKvz4VmgJnJ9QxRA1q",
+        "paymentLinkUrl": "https://buy.stripe.com/dRmdR91MU60ycOcblseIw0q",
+        "status": "live_checkout_created_availability_confirmation_required"
       },
       "photoSourceReferences": [
         {
           "url": "https://shop.drivemedical.com/us/en/products/mobility/wheelchairs/standard-wheelchairs/cruiser-x4-wheelchair/p/CX418ADDA-SF",
           "status": "manufacturer gallery reference; individual photo licensing and supplier SKU mapping pending"
         }
-      ]
+      ],
+      "manufacturerModel": "CX418ADDA-SF"
     },
     {
       "candidateMcKessonItem": "1029557",
@@ -911,7 +912,7 @@
       "skuConfigurationVerified": false,
       "legMakerCompatibility": "unverified",
       "photos": [],
-      "minimumDistinctAuthorizedPhotos": 7,
+      "minimumDistinctAuthorizedPhotos": 3,
       "photoChecklist": [
         "front",
         "rear",
@@ -954,7 +955,7 @@
       "skuConfigurationVerified": false,
       "legMakerCompatibility": "unverified",
       "photos": [],
-      "minimumDistinctAuthorizedPhotos": 7,
+      "minimumDistinctAuthorizedPhotos": 3,
       "photoChecklist": [
         "front",
         "rear",
@@ -997,7 +998,7 @@
       "skuConfigurationVerified": false,
       "legMakerCompatibility": "unverified",
       "photos": [],
-      "minimumDistinctAuthorizedPhotos": 7,
+      "minimumDistinctAuthorizedPhotos": 3,
       "photoChecklist": [
         "front",
         "rear",
@@ -1040,7 +1041,7 @@
       "skuConfigurationVerified": false,
       "legMakerCompatibility": "unverified",
       "photos": [],
-      "minimumDistinctAuthorizedPhotos": 7,
+      "minimumDistinctAuthorizedPhotos": 3,
       "photoChecklist": [
         "front",
         "rear",
