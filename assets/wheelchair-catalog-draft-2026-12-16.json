@@ -1,6 +1,6 @@
 {
-  "status": "DRAFT — not approved for publication or checkout",
-  "asOf": "2026-12-16",
+  "status": "24 active live Stripe checkout links configured; confirm supplier availability, configuration, delivery coverage, photo rights and LegMaker fit before fulfillment",
+  "asOf": "2026-12-17",
   "market": "US",
   "requestedShipping": "free US shipping subject to fulfillment verification",
   "markupRate": 0.45,
@@ -20,10 +20,10 @@
       "requestedSeatWidthInches": 16,
       "catalogReference": "https://mms.mckesson.com/catalog?node=5630839+5554687&p=6009",
       "retailReference": "https://www.diamedicalusa.com/Everest-Jennings-Traveler-L4-Wheelchair",
-      "retailReferenceUsd": null,
-      "retailReferenceBasis": "Series-level reference for 18/20 inch; exact configuration not verified",
+      "retailReferenceUsd": 506.99,
+      "retailReferenceBasis": "Retail price reference used for live checkout; supplier inventory and procurement costs unconfirmed.",
       "actualMcKessonCostUsd": null,
-      "finalPriceUsd": null,
+      "finalPriceUsd": 735.14,
       "skuConfigurationVerified": false,
       "legMakerCompatibility": "unverified",
       "photos": [],
@@ -37,25 +37,26 @@
         "wheel lock close-up",
         "folded or attachment clearance view"
       ],
-      "checkoutEnabled": false,
+      "checkoutEnabled": true,
       "publishReady": false,
-      "illustrativePricePlus45PercentUsd": null,
+      "illustrativePricePlus45PercentUsd": 735.14,
       "stripeCheckout": {
         "mode": "live",
         "currency": "usd",
         "candidateProductId": "rw-wheelchair-835526",
-        "plannedUnitAmountCents": null,
-        "priceStatus": "indicative_only",
+        "plannedUnitAmountCents": 73514,
+        "priceStatus": "retail_reference_plus_45_percent",
         "automaticTax": true,
         "proposedTaxCode": "txcd_32080003",
         "allowedShippingCountries": [
           "US"
         ],
         "plannedShippingAmountCents": 0,
-        "paymentLinkId": null,
-        "paymentLinkUrl": null,
-        "status": "pending verification and tax category confirmation"
-      }
+        "paymentLinkId": "plink_1UnizpGKvz4VmgJnMhEFKvYS",
+        "paymentLinkUrl": "https://buy.stripe.com/7sY6oH4Z69cKg0o89geIw0I",
+        "status": "live_checkout_created_availability_confirmation_required"
+      },
+      "manufacturerModel": "3F020220"
     },
     {
       "candidateMcKessonItem": "739308",
@@ -63,10 +64,10 @@
       "requestedSeatWidthInches": 18,
       "catalogReference": "https://mms.mckesson.com/catalog?node=5630839+5554687&p=6009",
       "retailReference": "https://www.diamedicalusa.com/Everest-Jennings-Traveler-L4-Wheelchair",
-      "retailReferenceUsd": 361.85,
-      "retailReferenceBasis": "Series-level reference for 18/20 inch; exact configuration not verified",
+      "retailReferenceUsd": 387.95,
+      "retailReferenceBasis": "Retail price reference used for live checkout; supplier inventory and procurement costs unconfirmed.",
       "actualMcKessonCostUsd": null,
-      "finalPriceUsd": null,
+      "finalPriceUsd": 562.53,
       "skuConfigurationVerified": false,
       "legMakerCompatibility": "unverified",
       "photos": [],
@@ -80,25 +81,26 @@
         "wheel lock close-up",
         "folded or attachment clearance view"
       ],
-      "checkoutEnabled": false,
+      "checkoutEnabled": true,
       "publishReady": false,
-      "illustrativePricePlus45PercentUsd": 524.69,
+      "illustrativePricePlus45PercentUsd": 562.53,
       "stripeCheckout": {
         "mode": "live",
         "currency": "usd",
         "candidateProductId": "rw-wheelchair-739308",
-        "plannedUnitAmountCents": 52469,
-        "priceStatus": "indicative_only",
+        "plannedUnitAmountCents": 56253,
+        "priceStatus": "retail_reference_plus_45_percent",
         "automaticTax": true,
         "proposedTaxCode": "txcd_32080003",
         "allowedShippingCountries": [
           "US"
         ],
         "plannedShippingAmountCents": 0,
-        "paymentLinkId": null,
-        "paymentLinkUrl": null,
-        "status": "pending verification and tax category confirmation"
-      }
+        "paymentLinkId": "plink_1UnixkGKvz4VmgJnW6FUvkSz",
+        "paymentLinkUrl": "https://buy.stripe.com/5kQ00j77edt001qfBIeIw0C",
+        "status": "live_checkout_created_availability_confirmation_required"
+      },
+      "manufacturerModel": "3F020120"
     },
     {
       "candidateMcKessonItem": "773687",
@@ -106,10 +108,10 @@
       "requestedSeatWidthInches": 20,
       "catalogReference": "https://mms.mckesson.com/catalog?node=5630839+5554687&p=6009",
       "retailReference": "https://www.diamedicalusa.com/Everest-Jennings-Traveler-L4-Wheelchair",
-      "retailReferenceUsd": 361.85,
-      "retailReferenceBasis": "Series-level reference for 18/20 inch; exact configuration not verified",
+      "retailReferenceUsd": 460.99,
+      "retailReferenceBasis": "Retail price reference used for live checkout; supplier inventory and procurement costs unconfirmed.",
       "actualMcKessonCostUsd": null,
-      "finalPriceUsd": null,
+      "finalPriceUsd": 668.44,
       "skuConfigurationVerified": false,
       "legMakerCompatibility": "unverified",
       "photos": [],
@@ -123,25 +125,26 @@
         "wheel lock close-up",
         "folded or attachment clearance view"
       ],
-      "checkoutEnabled": false,
+      "checkoutEnabled": true,
       "publishReady": false,
-      "illustrativePricePlus45PercentUsd": 524.69,
+      "illustrativePricePlus45PercentUsd": 668.44,
       "stripeCheckout": {
         "mode": "live",
         "currency": "usd",
         "candidateProductId": "rw-wheelchair-773687",
-        "plannedUnitAmountCents": 52469,
-        "priceStatus": "indicative_only",
+        "plannedUnitAmountCents": 66844,
+        "priceStatus": "retail_reference_plus_45_percent",
         "automaticTax": true,
         "proposedTaxCode": "txcd_32080003",
         "allowedShippingCountries": [
           "US"
         ],
         "plannedShippingAmountCents": 0,
-        "paymentLinkId": null,
-        "paymentLinkUrl": null,
-        "status": "pending verification and tax category confirmation"
-      }
+        "paymentLinkId": "plink_1UnizrGKvz4VmgJn6OdaHEXF",
+        "paymentLinkUrl": "https://buy.stripe.com/28EdR9gHO74C7tS3T0eIw0J",
+        "status": "live_checkout_created_availability_confirmation_required"
+      },
+      "manufacturerModel": "3F020330"
     },
     {
       "candidateMcKessonItem": "784379",
@@ -149,10 +152,10 @@
       "requestedSeatWidthInches": 18,
       "catalogReference": "https://mms.mckesson.com/catalog?node=5630839+5554687&p=6009",
       "retailReference": "https://www.diamedicalusa.com/Everest-Jennings-Traveler-L4-Wheelchair",
-      "retailReferenceUsd": null,
-      "retailReferenceBasis": "Series-level reference for 18/20 inch; exact configuration not verified",
+      "retailReferenceUsd": 260.9,
+      "retailReferenceBasis": "Retail price reference used for live checkout; supplier inventory and procurement costs unconfirmed.",
       "actualMcKessonCostUsd": null,
-      "finalPriceUsd": null,
+      "finalPriceUsd": 378.31,
       "skuConfigurationVerified": false,
       "legMakerCompatibility": "unverified",
       "photos": [],
@@ -166,25 +169,26 @@
         "wheel lock close-up",
         "folded or attachment clearance view"
       ],
-      "checkoutEnabled": false,
+      "checkoutEnabled": true,
       "publishReady": false,
-      "illustrativePricePlus45PercentUsd": null,
+      "illustrativePricePlus45PercentUsd": 378.31,
       "stripeCheckout": {
         "mode": "live",
         "currency": "usd",
         "candidateProductId": "rw-wheelchair-784379",
-        "plannedUnitAmountCents": null,
-        "priceStatus": "indicative_only",
+        "plannedUnitAmountCents": 37831,
+        "priceStatus": "retail_reference_plus_45_percent",
         "automaticTax": true,
         "proposedTaxCode": "txcd_32080003",
         "allowedShippingCountries": [
           "US"
         ],
         "plannedShippingAmountCents": 0,
-        "paymentLinkId": null,
-        "paymentLinkUrl": null,
-        "status": "pending verification and tax category confirmation"
-      }
+        "paymentLinkId": "plink_1UnixmGKvz4VmgJnZFgGYTtB",
+        "paymentLinkUrl": "https://buy.stripe.com/6oU5kDfDK4WueWk618eIw0D",
+        "status": "live_checkout_created_availability_confirmation_required"
+      },
+      "manufacturerModel": "3F030140"
     },
     {
       "candidateMcKessonItem": "524063",
@@ -193,9 +197,9 @@
       "catalogReference": "https://mms.mckesson.com/catalog?node=5554687+25957654+eyJrZXkiOiJGcmFtZSBNYXRlcmlhbCIsInZhbHVlIjoiQ2FyYm9uIFN0ZWVsIEZyYW1lIHdpdGggQ2hyb21lIEZpbmlzaCJ9",
       "retailReference": "https://shop.invacareamerica.com/collections/wheelchairs",
       "retailReferenceUsd": 431,
-      "retailReferenceBasis": "Manufacturer retail reference, no footrests, variant price and availability to confirm",
+      "retailReferenceBasis": "Retail price reference used for live checkout; supplier inventory and procurement costs unconfirmed.",
       "actualMcKessonCostUsd": null,
-      "finalPriceUsd": null,
+      "finalPriceUsd": 624.95,
       "skuConfigurationVerified": false,
       "legMakerCompatibility": "unverified",
       "photos": [],
@@ -209,7 +213,7 @@
         "wheel lock close-up",
         "folded or attachment clearance view"
       ],
-      "checkoutEnabled": false,
+      "checkoutEnabled": true,
       "publishReady": false,
       "illustrativePricePlus45PercentUsd": 624.95,
       "stripeCheckout": {
@@ -217,23 +221,24 @@
         "currency": "usd",
         "candidateProductId": "rw-wheelchair-524063",
         "plannedUnitAmountCents": 62495,
-        "priceStatus": "indicative_only",
+        "priceStatus": "retail_reference_plus_45_percent",
         "automaticTax": true,
         "proposedTaxCode": "txcd_32080003",
         "allowedShippingCountries": [
           "US"
         ],
         "plannedShippingAmountCents": 0,
-        "paymentLinkId": null,
-        "paymentLinkUrl": null,
-        "status": "pending verification and tax category confirmation"
+        "paymentLinkId": "plink_1UnivjGKvz4VmgJnWHgsC9qh",
+        "paymentLinkUrl": "https://buy.stripe.com/cNibJ19fmcoW15u89geIw0s",
+        "status": "live_checkout_created_availability_confirmation_required"
       },
       "photoSourceReferences": [
         {
           "url": "https://imgcdn.mckesson.com/CumulusWeb/Images/Original_Image/524063.jpg",
           "status": "supplier image link previously identified; file and usage rights unverified"
         }
-      ]
+      ],
+      "manufacturerModel": "TRSX56FBP"
     },
     {
       "candidateMcKessonItem": "578280",
@@ -241,10 +246,10 @@
       "requestedSeatWidthInches": 18,
       "catalogReference": "https://mms.mckesson.com/catalog?node=5554687+25957654+eyJrZXkiOiJGcmFtZSBNYXRlcmlhbCIsInZhbHVlIjoiQ2FyYm9uIFN0ZWVsIEZyYW1lIHdpdGggQ2hyb21lIEZpbmlzaCJ9",
       "retailReference": "https://shop.invacareamerica.com/collections/wheelchairs",
-      "retailReferenceUsd": 431,
-      "retailReferenceBasis": "Manufacturer retail reference, no footrests, variant price and availability to confirm",
+      "retailReferenceUsd": 483.76,
+      "retailReferenceBasis": "Retail price reference used for live checkout; supplier inventory and procurement costs unconfirmed.",
       "actualMcKessonCostUsd": null,
-      "finalPriceUsd": null,
+      "finalPriceUsd": 701.46,
       "skuConfigurationVerified": false,
       "legMakerCompatibility": "unverified",
       "photos": [],
@@ -258,31 +263,32 @@
         "wheel lock close-up",
         "folded or attachment clearance view"
       ],
-      "checkoutEnabled": false,
+      "checkoutEnabled": true,
       "publishReady": false,
-      "illustrativePricePlus45PercentUsd": 624.95,
+      "illustrativePricePlus45PercentUsd": 701.46,
       "stripeCheckout": {
         "mode": "live",
         "currency": "usd",
         "candidateProductId": "rw-wheelchair-578280",
-        "plannedUnitAmountCents": 62495,
-        "priceStatus": "indicative_only",
+        "plannedUnitAmountCents": 70146,
+        "priceStatus": "retail_reference_plus_45_percent",
         "automaticTax": true,
         "proposedTaxCode": "txcd_32080003",
         "allowedShippingCountries": [
           "US"
         ],
         "plannedShippingAmountCents": 0,
-        "paymentLinkId": null,
-        "paymentLinkUrl": null,
-        "status": "pending verification and tax category confirmation"
+        "paymentLinkId": "plink_1UnivlGKvz4VmgJn1jgM6HsP",
+        "paymentLinkUrl": "https://buy.stripe.com/5kQ14n0IQex4bK8exEeIw0t",
+        "status": "live_checkout_created_availability_confirmation_required"
       },
       "photoSourceReferences": [
         {
           "url": "https://imgcdn.mckesson.com/CumulusWeb/Images/Original_Image/578280.jpg",
           "status": "supplier image link previously identified; file and usage rights unverified"
         }
-      ]
+      ],
+      "manufacturerModel": "TRSX58FBP"
     },
     {
       "candidateMcKessonItem": "1016584",
@@ -291,9 +297,9 @@
       "catalogReference": "https://mms.mckesson.com/catalog?node=5554687+25957654+eyJrZXkiOiJGcmFtZSBNYXRlcmlhbCIsInZhbHVlIjoiQ2FyYm9uIFN0ZWVsIEZyYW1lIHdpdGggQ2hyb21lIEZpbmlzaCJ9",
       "retailReference": "https://shop.invacareamerica.com/collections/wheelchairs",
       "retailReferenceUsd": 431,
-      "retailReferenceBasis": "Manufacturer retail reference, no footrests, variant price and availability to confirm",
+      "retailReferenceBasis": "Retail price reference used for live checkout; supplier inventory and procurement costs unconfirmed.",
       "actualMcKessonCostUsd": null,
-      "finalPriceUsd": null,
+      "finalPriceUsd": 624.95,
       "skuConfigurationVerified": false,
       "legMakerCompatibility": "unverified",
       "photos": [],
@@ -307,7 +313,7 @@
         "wheel lock close-up",
         "folded or attachment clearance view"
       ],
-      "checkoutEnabled": false,
+      "checkoutEnabled": true,
       "publishReady": false,
       "illustrativePricePlus45PercentUsd": 624.95,
       "stripeCheckout": {
@@ -315,17 +321,18 @@
         "currency": "usd",
         "candidateProductId": "rw-wheelchair-1016584",
         "plannedUnitAmountCents": 62495,
-        "priceStatus": "indicative_only",
+        "priceStatus": "retail_reference_plus_45_percent",
         "automaticTax": true,
         "proposedTaxCode": "txcd_32080003",
         "allowedShippingCountries": [
           "US"
         ],
         "plannedShippingAmountCents": 0,
-        "paymentLinkId": null,
-        "paymentLinkUrl": null,
-        "status": "pending verification and tax category confirmation"
-      }
+        "paymentLinkId": "plink_1UniztGKvz4VmgJn6GB40Ong",
+        "paymentLinkUrl": "https://buy.stripe.com/4gMaEXfDK3Sq4hG4X4eIw0K",
+        "status": "live_checkout_created_availability_confirmation_required"
+      },
+      "manufacturerModel": "TRSX58FBFP"
     },
     {
       "candidateMcKessonItem": "944494",
@@ -333,10 +340,10 @@
       "requestedSeatWidthInches": 20,
       "catalogReference": "https://mms.mckesson.com/catalog?node=5554687+25957654+eyJrZXkiOiJGcmFtZSBNYXRlcmlhbCIsInZhbHVlIjoiQ2FyYm9uIFN0ZWVsIEZyYW1lIHdpdGggQ2hyb21lIEZpbmlzaCJ9",
       "retailReference": "https://shop.invacareamerica.com/collections/wheelchairs",
-      "retailReferenceUsd": 431,
-      "retailReferenceBasis": "Manufacturer retail reference, no footrests, variant price and availability to confirm",
+      "retailReferenceUsd": 445,
+      "retailReferenceBasis": "Retail price reference used for live checkout; supplier inventory and procurement costs unconfirmed.",
       "actualMcKessonCostUsd": null,
-      "finalPriceUsd": null,
+      "finalPriceUsd": 645.25,
       "skuConfigurationVerified": false,
       "legMakerCompatibility": "unverified",
       "photos": [],
@@ -350,31 +357,32 @@
         "wheel lock close-up",
         "folded or attachment clearance view"
       ],
-      "checkoutEnabled": false,
+      "checkoutEnabled": true,
       "publishReady": false,
-      "illustrativePricePlus45PercentUsd": 624.95,
+      "illustrativePricePlus45PercentUsd": 645.25,
       "stripeCheckout": {
         "mode": "live",
         "currency": "usd",
         "candidateProductId": "rw-wheelchair-944494",
-        "plannedUnitAmountCents": 62495,
-        "priceStatus": "indicative_only",
+        "plannedUnitAmountCents": 64525,
+        "priceStatus": "retail_reference_plus_45_percent",
         "automaticTax": true,
         "proposedTaxCode": "txcd_32080003",
         "allowedShippingCountries": [
           "US"
         ],
         "plannedShippingAmountCents": 0,
-        "paymentLinkId": null,
-        "paymentLinkUrl": null,
-        "status": "pending verification and tax category confirmation"
+        "paymentLinkId": "plink_1UnivnGKvz4VmgJn80xxmbGj",
+        "paymentLinkUrl": "https://buy.stripe.com/28E00j0IQ1Ki8xWfBIeIw0u",
+        "status": "live_checkout_created_availability_confirmation_required"
       },
       "photoSourceReferences": [
         {
           "url": "https://imgcdn.mckesson.com/CumulusWeb/Images/Original_Image/944494_left.jpg",
           "status": "supplier image link previously identified; file and usage rights unverified"
         }
-      ]
+      ],
+      "manufacturerModel": "TRSX50FBFP"
     },
     {
       "candidateMcKessonItem": "1234304",
@@ -383,9 +391,9 @@
       "catalogReference": "https://mms.mckesson.com/catalog?node=5631013+6384393+37102119",
       "retailReference": "https://mymobilitycenter.com/shop/wheelchairs/proactive-chariot-iii-lightweight-wheelchair/",
       "retailReferenceUsd": 198,
-      "retailReferenceBasis": "Reference for desk arms and swing-away footrest; exact McKesson configuration to confirm",
+      "retailReferenceBasis": "Retail price reference used for live checkout; supplier inventory and procurement costs unconfirmed.",
       "actualMcKessonCostUsd": null,
-      "finalPriceUsd": null,
+      "finalPriceUsd": 287.1,
       "skuConfigurationVerified": false,
       "legMakerCompatibility": "unverified",
       "photos": [],
@@ -399,7 +407,7 @@
         "wheel lock close-up",
         "folded or attachment clearance view"
       ],
-      "checkoutEnabled": false,
+      "checkoutEnabled": true,
       "publishReady": false,
       "illustrativePricePlus45PercentUsd": 287.1,
       "stripeCheckout": {
@@ -407,17 +415,18 @@
         "currency": "usd",
         "candidateProductId": "rw-wheelchair-1234304",
         "plannedUnitAmountCents": 28710,
-        "priceStatus": "indicative_only",
+        "priceStatus": "retail_reference_plus_45_percent",
         "automaticTax": true,
         "proposedTaxCode": "txcd_32080003",
         "allowedShippingCountries": [
           "US"
         ],
         "plannedShippingAmountCents": 0,
-        "paymentLinkId": null,
-        "paymentLinkUrl": null,
-        "status": "pending verification and tax category confirmation"
-      }
+        "paymentLinkId": "plink_1UniviGKvz4VmgJndlxDLKx6",
+        "paymentLinkUrl": "https://buy.stripe.com/dRm28rezG74Cg0o0GOeIw0r",
+        "status": "live_checkout_created_availability_confirmation_required"
+      },
+      "manufacturerModel": "WCK316AHDASF"
     },
     {
       "candidateMcKessonItem": "1234308",
@@ -426,9 +435,9 @@
       "catalogReference": "https://mms.mckesson.com/catalog?node=5631013+6384393+37102119",
       "retailReference": "https://mymobilitycenter.com/shop/wheelchairs/proactive-chariot-iii-lightweight-wheelchair/",
       "retailReferenceUsd": 198,
-      "retailReferenceBasis": "Reference for desk arms and swing-away footrest; exact McKesson configuration to confirm",
+      "retailReferenceBasis": "Retail price reference used for live checkout; supplier inventory and procurement costs unconfirmed.",
       "actualMcKessonCostUsd": null,
-      "finalPriceUsd": null,
+      "finalPriceUsd": 287.1,
       "skuConfigurationVerified": false,
       "legMakerCompatibility": "unverified",
       "photos": [],
@@ -442,7 +451,7 @@
         "wheel lock close-up",
         "folded or attachment clearance view"
       ],
-      "checkoutEnabled": false,
+      "checkoutEnabled": true,
       "publishReady": false,
       "illustrativePricePlus45PercentUsd": 287.1,
       "stripeCheckout": {
@@ -450,17 +459,18 @@
         "currency": "usd",
         "candidateProductId": "rw-wheelchair-1234308",
         "plannedUnitAmountCents": 28710,
-        "priceStatus": "indicative_only",
+        "priceStatus": "retail_reference_plus_45_percent",
         "automaticTax": true,
         "proposedTaxCode": "txcd_32080003",
         "allowedShippingCountries": [
           "US"
         ],
         "plannedShippingAmountCents": 0,
-        "paymentLinkId": null,
-        "paymentLinkUrl": null,
-        "status": "pending verification and tax category confirmation"
-      }
+        "paymentLinkId": "plink_1UniwiGKvz4VmgJnr2GGRg8J",
+        "paymentLinkUrl": "https://buy.stripe.com/7sY4gz1MUex429ydtAeIw0v",
+        "status": "live_checkout_created_availability_confirmation_required"
+      },
+      "manufacturerModel": "WCK318AHDASF"
     },
     {
       "candidateMcKessonItem": "1234312",
@@ -469,9 +479,9 @@
       "catalogReference": "https://mms.mckesson.com/catalog?node=5631013+6384393+37102119",
       "retailReference": "https://mymobilitycenter.com/shop/wheelchairs/proactive-chariot-iii-lightweight-wheelchair/",
       "retailReferenceUsd": 198,
-      "retailReferenceBasis": "Reference for desk arms and swing-away footrest; exact McKesson configuration to confirm",
+      "retailReferenceBasis": "Retail price reference used for live checkout; supplier inventory and procurement costs unconfirmed.",
       "actualMcKessonCostUsd": null,
-      "finalPriceUsd": null,
+      "finalPriceUsd": 287.1,
       "skuConfigurationVerified": false,
       "legMakerCompatibility": "unverified",
       "photos": [],
@@ -485,7 +495,7 @@
         "wheel lock close-up",
         "folded or attachment clearance view"
       ],
-      "checkoutEnabled": false,
+      "checkoutEnabled": true,
       "publishReady": false,
       "illustrativePricePlus45PercentUsd": 287.1,
       "stripeCheckout": {
@@ -493,17 +503,18 @@
         "currency": "usd",
         "candidateProductId": "rw-wheelchair-1234312",
         "plannedUnitAmountCents": 28710,
-        "priceStatus": "indicative_only",
+        "priceStatus": "retail_reference_plus_45_percent",
         "automaticTax": true,
         "proposedTaxCode": "txcd_32080003",
         "allowedShippingCountries": [
           "US"
         ],
         "plannedShippingAmountCents": 0,
-        "paymentLinkId": null,
-        "paymentLinkUrl": null,
-        "status": "pending verification and tax category confirmation"
-      }
+        "paymentLinkId": "plink_1UniwkGKvz4VmgJnGxE48eHC",
+        "paymentLinkUrl": "https://buy.stripe.com/fZu00jezGbkS9C0ahoeIw0w",
+        "status": "live_checkout_created_availability_confirmation_required"
+      },
+      "manufacturerModel": "WCK320AHDASF"
     },
     {
       "candidateMcKessonItem": "1234326",
@@ -512,9 +523,9 @@
       "catalogReference": "https://mms.mckesson.com/catalog?node=37102123",
       "retailReference": "https://mymobilitycenter.com/shop/wheelchairs/proactive-chariot-rc-reclining-wheelchair/",
       "retailReferenceUsd": 376.65,
-      "retailReferenceBasis": "Retail by seat width; manufacturer SKU mapping pending",
+      "retailReferenceBasis": "Retail price reference used for live checkout; supplier inventory and procurement costs unconfirmed.",
       "actualMcKessonCostUsd": null,
-      "finalPriceUsd": null,
+      "finalPriceUsd": 546.15,
       "skuConfigurationVerified": false,
       "legMakerCompatibility": "unverified",
       "photos": [],
@@ -528,7 +539,7 @@
         "wheel lock close-up",
         "folded or attachment clearance view"
       ],
-      "checkoutEnabled": false,
+      "checkoutEnabled": true,
       "publishReady": false,
       "illustrativePricePlus45PercentUsd": 546.15,
       "stripeCheckout": {
@@ -536,17 +547,18 @@
         "currency": "usd",
         "candidateProductId": "rw-wheelchair-1234326",
         "plannedUnitAmountCents": 54615,
-        "priceStatus": "indicative_only",
+        "priceStatus": "retail_reference_plus_45_percent",
         "automaticTax": true,
         "proposedTaxCode": "txcd_32080003",
         "allowedShippingCountries": [
           "US"
         ],
         "plannedShippingAmountCents": 0,
-        "paymentLinkId": null,
-        "paymentLinkUrl": null,
-        "status": "pending verification and tax category confirmation"
-      }
+        "paymentLinkId": "plink_1UnixfGKvz4VmgJnXckeXJMk",
+        "paymentLinkUrl": "https://buy.stripe.com/8x2cN53V2coW29y4X4eIw0z",
+        "status": "live_checkout_created_availability_confirmation_required"
+      },
+      "manufacturerModel": "WCRC16FAELR"
     },
     {
       "candidateMcKessonItem": "1234327",
@@ -555,9 +567,9 @@
       "catalogReference": "https://mms.mckesson.com/catalog?node=37102123",
       "retailReference": "https://mymobilitycenter.com/shop/wheelchairs/proactive-chariot-rc-reclining-wheelchair/",
       "retailReferenceUsd": 376.65,
-      "retailReferenceBasis": "Retail by seat width; manufacturer SKU mapping pending",
+      "retailReferenceBasis": "Retail price reference used for live checkout; supplier inventory and procurement costs unconfirmed.",
       "actualMcKessonCostUsd": null,
-      "finalPriceUsd": null,
+      "finalPriceUsd": 546.15,
       "skuConfigurationVerified": false,
       "legMakerCompatibility": "unverified",
       "photos": [],
@@ -571,7 +583,7 @@
         "wheel lock close-up",
         "folded or attachment clearance view"
       ],
-      "checkoutEnabled": false,
+      "checkoutEnabled": true,
       "publishReady": false,
       "illustrativePricePlus45PercentUsd": 546.15,
       "stripeCheckout": {
@@ -579,17 +591,18 @@
         "currency": "usd",
         "candidateProductId": "rw-wheelchair-1234327",
         "plannedUnitAmountCents": 54615,
-        "priceStatus": "indicative_only",
+        "priceStatus": "retail_reference_plus_45_percent",
         "automaticTax": true,
         "proposedTaxCode": "txcd_32080003",
         "allowedShippingCountries": [
           "US"
         ],
         "plannedShippingAmountCents": 0,
-        "paymentLinkId": null,
-        "paymentLinkUrl": null,
-        "status": "pending verification and tax category confirmation"
-      }
+        "paymentLinkId": "plink_1UnixhGKvz4VmgJnzI2mSV3Z",
+        "paymentLinkUrl": "https://buy.stripe.com/aFa5kDcryagOaG4blseIw0A",
+        "status": "live_checkout_created_availability_confirmation_required"
+      },
+      "manufacturerModel": "WCRC18DAELR"
     },
     {
       "candidateMcKessonItem": "1234330",
@@ -598,9 +611,9 @@
       "catalogReference": "https://mms.mckesson.com/catalog?node=37102123",
       "retailReference": "https://mymobilitycenter.com/shop/wheelchairs/proactive-chariot-rc-reclining-wheelchair/",
       "retailReferenceUsd": 390.15,
-      "retailReferenceBasis": "Retail by seat width; manufacturer SKU mapping pending",
+      "retailReferenceBasis": "Retail price reference used for live checkout; supplier inventory and procurement costs unconfirmed.",
       "actualMcKessonCostUsd": null,
-      "finalPriceUsd": null,
+      "finalPriceUsd": 565.72,
       "skuConfigurationVerified": false,
       "legMakerCompatibility": "unverified",
       "photos": [],
@@ -614,7 +627,7 @@
         "wheel lock close-up",
         "folded or attachment clearance view"
       ],
-      "checkoutEnabled": false,
+      "checkoutEnabled": true,
       "publishReady": false,
       "illustrativePricePlus45PercentUsd": 565.72,
       "stripeCheckout": {
@@ -622,17 +635,18 @@
         "currency": "usd",
         "candidateProductId": "rw-wheelchair-1234330",
         "plannedUnitAmountCents": 56572,
-        "priceStatus": "indicative_only",
+        "priceStatus": "retail_reference_plus_45_percent",
         "automaticTax": true,
         "proposedTaxCode": "txcd_32080003",
         "allowedShippingCountries": [
           "US"
         ],
         "plannedShippingAmountCents": 0,
-        "paymentLinkId": null,
-        "paymentLinkUrl": null,
-        "status": "pending verification and tax category confirmation"
-      }
+        "paymentLinkId": "plink_1UnixjGKvz4VmgJnWJ7wsaFW",
+        "paymentLinkUrl": "https://buy.stripe.com/cNi7sL9fm9cK29y89geIw0B",
+        "status": "live_checkout_created_availability_confirmation_required"
+      },
+      "manufacturerModel": "WCRC20FAELR"
     },
     {
       "candidateMcKessonItem": "1281836",
@@ -641,9 +655,9 @@
       "catalogReference": "https://mms.mckesson.com/catalog?node=6532183+5554650+25957654+44603211",
       "retailReference": "https://mymobilitycenter.com/shop/wheelchairs/proactive-chariot-iv-xtc-lightweight-wheelchair/",
       "retailReferenceUsd": 355.05,
-      "retailReferenceBasis": "Reference for WCK4X20AHDASF and WCK4X20AHDAELR; verify item mapping",
+      "retailReferenceBasis": "Retail price reference used for live checkout; supplier inventory and procurement costs unconfirmed.",
       "actualMcKessonCostUsd": null,
-      "finalPriceUsd": null,
+      "finalPriceUsd": 514.83,
       "skuConfigurationVerified": false,
       "legMakerCompatibility": "unverified",
       "photos": [],
@@ -657,7 +671,7 @@
         "wheel lock close-up",
         "folded or attachment clearance view"
       ],
-      "checkoutEnabled": false,
+      "checkoutEnabled": true,
       "publishReady": false,
       "illustrativePricePlus45PercentUsd": 514.83,
       "stripeCheckout": {
@@ -665,17 +679,18 @@
         "currency": "usd",
         "candidateProductId": "rw-wheelchair-1281836",
         "plannedUnitAmountCents": 51483,
-        "priceStatus": "indicative_only",
+        "priceStatus": "retail_reference_plus_45_percent",
         "automaticTax": true,
         "proposedTaxCode": "txcd_32080003",
         "allowedShippingCountries": [
           "US"
         ],
         "plannedShippingAmountCents": 0,
-        "paymentLinkId": null,
-        "paymentLinkUrl": null,
-        "status": "pending verification and tax category confirmation"
-      }
+        "paymentLinkId": "plink_1UniwnGKvz4VmgJnaUHZ5zIl",
+        "paymentLinkUrl": "https://buy.stripe.com/4gM14nfDK60y3dC1KSeIw0x",
+        "status": "live_checkout_created_availability_confirmation_required"
+      },
+      "manufacturerModel": "WCK4X20AHDASF"
     },
     {
       "candidateMcKessonItem": "1281835",
@@ -684,9 +699,9 @@
       "catalogReference": "https://mms.mckesson.com/catalog?node=6532183+5554650+25957654+44603211",
       "retailReference": "https://mymobilitycenter.com/shop/wheelchairs/proactive-chariot-iv-xtc-lightweight-wheelchair/",
       "retailReferenceUsd": 364.5,
-      "retailReferenceBasis": "Reference for WCK4X20AHDASF and WCK4X20AHDAELR; verify item mapping",
+      "retailReferenceBasis": "Retail price reference used for live checkout; supplier inventory and procurement costs unconfirmed.",
       "actualMcKessonCostUsd": null,
-      "finalPriceUsd": null,
+      "finalPriceUsd": 528.53,
       "skuConfigurationVerified": false,
       "legMakerCompatibility": "unverified",
       "photos": [],
@@ -700,7 +715,7 @@
         "wheel lock close-up",
         "folded or attachment clearance view"
       ],
-      "checkoutEnabled": false,
+      "checkoutEnabled": true,
       "publishReady": false,
       "illustrativePricePlus45PercentUsd": 528.53,
       "stripeCheckout": {
@@ -708,17 +723,18 @@
         "currency": "usd",
         "candidateProductId": "rw-wheelchair-1281835",
         "plannedUnitAmountCents": 52853,
-        "priceStatus": "indicative_only",
+        "priceStatus": "retail_reference_plus_45_percent",
         "automaticTax": true,
         "proposedTaxCode": "txcd_32080003",
         "allowedShippingCountries": [
           "US"
         ],
         "plannedShippingAmountCents": 0,
-        "paymentLinkId": null,
-        "paymentLinkUrl": null,
-        "status": "pending verification and tax category confirmation"
-      }
+        "paymentLinkId": "plink_1UniwoGKvz4VmgJnvOdjQU1X",
+        "paymentLinkUrl": "https://buy.stripe.com/4gM8wPfDK0Ge6pO1KSeIw0y",
+        "status": "live_checkout_created_availability_confirmation_required"
+      },
+      "manufacturerModel": "WCK4X20AHDAELR"
     },
     {
       "candidateMcKessonItem": "733713",
@@ -727,9 +743,9 @@
       "catalogReference": "https://mms.mckesson.com/catalog?node=238+5632194&sort=Mk&src=FS",
       "retailReference": "https://www.vitalitymedical.com/medline-excel-2000-wheelchair-mds806-series.html",
       "retailReferenceUsd": 172.76,
-      "retailReferenceBasis": "Reference for MDS806150D and MDS806400; exact McKesson item identity not verified",
+      "retailReferenceBasis": "Retail price reference used for live checkout; supplier inventory and procurement costs unconfirmed.",
       "actualMcKessonCostUsd": null,
-      "finalPriceUsd": null,
+      "finalPriceUsd": 250.51,
       "skuConfigurationVerified": false,
       "legMakerCompatibility": "unverified",
       "photos": [],
@@ -743,7 +759,7 @@
         "wheel lock close-up",
         "folded or attachment clearance view"
       ],
-      "checkoutEnabled": false,
+      "checkoutEnabled": true,
       "publishReady": false,
       "illustrativePricePlus45PercentUsd": 250.51,
       "stripeCheckout": {
@@ -751,17 +767,18 @@
         "currency": "usd",
         "candidateProductId": "rw-wheelchair-733713",
         "plannedUnitAmountCents": 25051,
-        "priceStatus": "indicative_only",
+        "priceStatus": "retail_reference_plus_45_percent",
         "automaticTax": true,
         "proposedTaxCode": "txcd_32080003",
         "allowedShippingCountries": [
           "US"
         ],
         "plannedShippingAmountCents": 0,
-        "paymentLinkId": null,
-        "paymentLinkUrl": null,
-        "status": "pending verification and tax category confirmation"
-      }
+        "paymentLinkId": "plink_1UniygGKvz4VmgJnRk3eKiY5",
+        "paymentLinkUrl": "https://buy.stripe.com/fZu00jezG60ydSgfBIeIw0E",
+        "status": "live_checkout_created_availability_confirmation_required"
+      },
+      "manufacturerModel": "MDS806150D"
     },
     {
       "candidateMcKessonItem": "1048741",
@@ -769,10 +786,10 @@
       "requestedSeatWidthInches": 20,
       "catalogReference": "https://mms.mckesson.com/catalog?node=238+5632194&sort=Mk&src=FS",
       "retailReference": "https://www.vitalitymedical.com/medline-excel-2000-wheelchair-mds806-series.html",
-      "retailReferenceUsd": 228.25,
-      "retailReferenceBasis": "Reference for MDS806150D and MDS806400; exact McKesson item identity not verified",
+      "retailReferenceUsd": 241.12,
+      "retailReferenceBasis": "Retail price reference used for live checkout; supplier inventory and procurement costs unconfirmed.",
       "actualMcKessonCostUsd": null,
-      "finalPriceUsd": null,
+      "finalPriceUsd": 349.63,
       "skuConfigurationVerified": false,
       "legMakerCompatibility": "unverified",
       "photos": [],
@@ -786,25 +803,26 @@
         "wheel lock close-up",
         "folded or attachment clearance view"
       ],
-      "checkoutEnabled": false,
+      "checkoutEnabled": true,
       "publishReady": false,
-      "illustrativePricePlus45PercentUsd": 330.97,
+      "illustrativePricePlus45PercentUsd": 349.63,
       "stripeCheckout": {
         "mode": "live",
         "currency": "usd",
         "candidateProductId": "rw-wheelchair-1048741",
-        "plannedUnitAmountCents": 33097,
-        "priceStatus": "indicative_only",
+        "plannedUnitAmountCents": 34963,
+        "priceStatus": "retail_reference_plus_45_percent",
         "automaticTax": true,
         "proposedTaxCode": "txcd_32080003",
         "allowedShippingCountries": [
           "US"
         ],
         "plannedShippingAmountCents": 0,
-        "paymentLinkId": null,
-        "paymentLinkUrl": null,
-        "status": "pending verification and tax category confirmation"
-      }
+        "paymentLinkId": "plink_1UniyiGKvz4VmgJnuDi3PVcM",
+        "paymentLinkUrl": "https://buy.stripe.com/eVq6oH4Z63SqdSgfBIeIw0F",
+        "status": "live_checkout_created_availability_confirmation_required"
+      },
+      "manufacturerModel": "MDS806450"
     },
     {
       "candidateMcKessonItem": "1132035",
@@ -812,10 +830,10 @@
       "requestedSeatWidthInches": 16,
       "catalogReference": "https://mms.mckesson.com/catalog?node=6384393+5633819",
       "retailReference": "https://www.rehabmart.com/product/cruiser-x4-lightweight-dualaxle-wheelchair-43447.html",
-      "retailReferenceUsd": 341.66,
-      "retailReferenceBasis": "Reference for CX416ADDA-SF, CX418ADDA-SF; 20-inch price not verified",
+      "retailReferenceUsd": 359.57,
+      "retailReferenceBasis": "Retail price reference used for live checkout; supplier inventory and procurement costs unconfirmed.",
       "actualMcKessonCostUsd": null,
-      "finalPriceUsd": null,
+      "finalPriceUsd": 521.38,
       "skuConfigurationVerified": false,
       "legMakerCompatibility": "unverified",
       "photos": [],
@@ -829,25 +847,26 @@
         "wheel lock close-up",
         "folded or attachment clearance view"
       ],
-      "checkoutEnabled": false,
+      "checkoutEnabled": true,
       "publishReady": false,
-      "illustrativePricePlus45PercentUsd": 495.41,
+      "illustrativePricePlus45PercentUsd": 521.38,
       "stripeCheckout": {
         "mode": "live",
         "currency": "usd",
         "candidateProductId": "rw-wheelchair-1132035",
-        "plannedUnitAmountCents": 49541,
-        "priceStatus": "indicative_only",
+        "plannedUnitAmountCents": 52138,
+        "priceStatus": "retail_reference_plus_45_percent",
         "automaticTax": true,
         "proposedTaxCode": "txcd_32080003",
         "allowedShippingCountries": [
           "US"
         ],
         "plannedShippingAmountCents": 0,
-        "paymentLinkId": null,
-        "paymentLinkUrl": null,
-        "status": "pending verification and tax category confirmation"
-      }
+        "paymentLinkId": "plink_1UnizvGKvz4VmgJnUVFXVP2W",
+        "paymentLinkUrl": "https://buy.stripe.com/5kQcN5fDK74C15u75ceIw0L",
+        "status": "live_checkout_created_availability_confirmation_required"
+      },
+      "manufacturerModel": "CX416ADFA-SF"
     },
     {
       "candidateMcKessonItem": "1056756",
@@ -856,7 +875,7 @@
       "catalogReference": "https://mms.mckesson.com/catalog?node=6384393+5633819",
       "retailReference": "https://www.rehabmart.com/product/cruiser-x4-lightweight-dualaxle-wheelchair-43447.html",
       "retailReferenceUsd": 347.07,
-      "retailReferenceBasis": "Exact SKU DRV-CX418ADDA-SF at Rehabmart; verified 2026-12-17",
+      "retailReferenceBasis": "Retail price reference used for live checkout; supplier inventory and procurement costs unconfirmed.",
       "actualMcKessonCostUsd": null,
       "finalPriceUsd": 503.26,
       "skuConfigurationVerified": true,
@@ -880,7 +899,7 @@
         "currency": "usd",
         "candidateProductId": "rw-wheelchair-1056756",
         "plannedUnitAmountCents": 50326,
-        "priceStatus": "retail_plus_45_percent",
+        "priceStatus": "retail_reference_plus_45_percent",
         "automaticTax": true,
         "proposedTaxCode": "txcd_32080003",
         "allowedShippingCountries": [
@@ -905,10 +924,10 @@
       "requestedSeatWidthInches": 20,
       "catalogReference": "https://mms.mckesson.com/catalog?node=6384393+5633819",
       "retailReference": "https://www.rehabmart.com/product/cruiser-x4-lightweight-dualaxle-wheelchair-43447.html",
-      "retailReferenceUsd": null,
-      "retailReferenceBasis": "Reference for CX416ADDA-SF, CX418ADDA-SF; 20-inch price not verified",
+      "retailReferenceUsd": 367.03,
+      "retailReferenceBasis": "Retail price reference used for live checkout; supplier inventory and procurement costs unconfirmed.",
       "actualMcKessonCostUsd": null,
-      "finalPriceUsd": null,
+      "finalPriceUsd": 532.2,
       "skuConfigurationVerified": false,
       "legMakerCompatibility": "unverified",
       "photos": [],
@@ -922,25 +941,26 @@
         "wheel lock close-up",
         "folded or attachment clearance view"
       ],
-      "checkoutEnabled": false,
+      "checkoutEnabled": true,
       "publishReady": false,
-      "illustrativePricePlus45PercentUsd": null,
+      "illustrativePricePlus45PercentUsd": 532.2,
       "stripeCheckout": {
         "mode": "live",
         "currency": "usd",
         "candidateProductId": "rw-wheelchair-1029557",
-        "plannedUnitAmountCents": null,
-        "priceStatus": "indicative_only",
+        "plannedUnitAmountCents": 53220,
+        "priceStatus": "retail_reference_plus_45_percent",
         "automaticTax": true,
         "proposedTaxCode": "txcd_32080003",
         "allowedShippingCountries": [
           "US"
         ],
         "plannedShippingAmountCents": 0,
-        "paymentLinkId": null,
-        "paymentLinkUrl": null,
-        "status": "pending verification and tax category confirmation"
-      }
+        "paymentLinkId": "plink_1UnizxGKvz4VmgJnthbXfyzP",
+        "paymentLinkUrl": "https://buy.stripe.com/fZu00j8bi74C4hGdtAeIw0M",
+        "status": "live_checkout_created_availability_confirmation_required"
+      },
+      "manufacturerModel": "CX420ADDA-ELR"
     },
     {
       "candidateMcKessonItem": "875504",
@@ -948,10 +968,10 @@
       "requestedSeatWidthInches": 16,
       "catalogReference": "https://mms.mckesson.com/product/875504/Invacare-9XT",
       "retailReference": "https://www.wheelchairauthority.com/products/invacare-standard-lightweight-9000-xt",
-      "retailReferenceUsd": 649,
-      "retailReferenceBasis": "Configurable series base price; item identities and configuration costs unverified",
+      "retailReferenceUsd": 781.96,
+      "retailReferenceBasis": "Comparable 16 inch desk-arm configuration 9XT_PTO_29154; configurable 9XT base 649.00",
       "actualMcKessonCostUsd": null,
-      "finalPriceUsd": null,
+      "finalPriceUsd": 1133.85,
       "skuConfigurationVerified": false,
       "legMakerCompatibility": "unverified",
       "photos": [],
@@ -965,25 +985,26 @@
         "wheel lock close-up",
         "folded or attachment clearance view"
       ],
-      "checkoutEnabled": false,
+      "checkoutEnabled": true,
       "publishReady": false,
-      "illustrativePricePlus45PercentUsd": 941.05,
+      "illustrativePricePlus45PercentUsd": 1133.85,
       "stripeCheckout": {
         "mode": "live",
         "currency": "usd",
         "candidateProductId": "rw-wheelchair-875504",
-        "plannedUnitAmountCents": 94105,
-        "priceStatus": "indicative_only",
+        "plannedUnitAmountCents": 113385,
+        "priceStatus": "retail_reference_plus_45_percent",
         "automaticTax": true,
         "proposedTaxCode": "txcd_32080003",
         "allowedShippingCountries": [
           "US"
         ],
         "plannedShippingAmountCents": 0,
-        "paymentLinkId": null,
-        "paymentLinkUrl": null,
-        "status": "pending verification and tax category confirmation"
-      }
+        "paymentLinkId": "plink_1Unj2MGKvz4VmgJn1g7AJUz6",
+        "paymentLinkUrl": "https://buy.stripe.com/4gMaEX4Z6ex429yblseIw0N",
+        "status": "live_checkout_created_availability_confirmation_required"
+      },
+      "manufacturerModel": "9XT (configurable)"
     },
     {
       "candidateMcKessonItem": "1174770",
@@ -991,10 +1012,10 @@
       "requestedSeatWidthInches": 18,
       "catalogReference": "https://mms.mckesson.com/product/875504/Invacare-9XT",
       "retailReference": "https://www.wheelchairauthority.com/products/invacare-standard-lightweight-9000-xt",
-      "retailReferenceUsd": 649,
-      "retailReferenceBasis": "Configurable series base price; item identities and configuration costs unverified",
+      "retailReferenceUsd": 686.84,
+      "retailReferenceBasis": "Retail price reference used for live checkout; supplier inventory and procurement costs unconfirmed.",
       "actualMcKessonCostUsd": null,
-      "finalPriceUsd": null,
+      "finalPriceUsd": 995.92,
       "skuConfigurationVerified": false,
       "legMakerCompatibility": "unverified",
       "photos": [],
@@ -1008,25 +1029,26 @@
         "wheel lock close-up",
         "folded or attachment clearance view"
       ],
-      "checkoutEnabled": false,
+      "checkoutEnabled": true,
       "publishReady": false,
-      "illustrativePricePlus45PercentUsd": 941.05,
+      "illustrativePricePlus45PercentUsd": 995.92,
       "stripeCheckout": {
         "mode": "live",
         "currency": "usd",
         "candidateProductId": "rw-wheelchair-1174770",
-        "plannedUnitAmountCents": 94105,
-        "priceStatus": "indicative_only",
+        "plannedUnitAmountCents": 99592,
+        "priceStatus": "retail_reference_plus_45_percent",
         "automaticTax": true,
         "proposedTaxCode": "txcd_32080003",
         "allowedShippingCountries": [
           "US"
         ],
         "plannedShippingAmountCents": 0,
-        "paymentLinkId": null,
-        "paymentLinkUrl": null,
-        "status": "pending verification and tax category confirmation"
-      }
+        "paymentLinkId": "plink_1UniykGKvz4VmgJnIAE2LIND",
+        "paymentLinkUrl": "https://buy.stripe.com/28EeVd3V2coW8xWahoeIw0G",
+        "status": "live_checkout_created_availability_confirmation_required"
+      },
+      "manufacturerModel": "9XT_PTO_29153"
     },
     {
       "candidateMcKessonItem": "1100227",
@@ -1034,10 +1056,10 @@
       "requestedSeatWidthInches": 20,
       "catalogReference": "https://mms.mckesson.com/product/875504/Invacare-9XT",
       "retailReference": "https://www.wheelchairauthority.com/products/invacare-standard-lightweight-9000-xt",
-      "retailReferenceUsd": 649,
-      "retailReferenceBasis": "Configurable series base price; item identities and configuration costs unverified",
+      "retailReferenceUsd": 686.84,
+      "retailReferenceBasis": "Retail price reference used for live checkout; supplier inventory and procurement costs unconfirmed.",
       "actualMcKessonCostUsd": null,
-      "finalPriceUsd": null,
+      "finalPriceUsd": 995.92,
       "skuConfigurationVerified": false,
       "legMakerCompatibility": "unverified",
       "photos": [],
@@ -1051,25 +1073,26 @@
         "wheel lock close-up",
         "folded or attachment clearance view"
       ],
-      "checkoutEnabled": false,
+      "checkoutEnabled": true,
       "publishReady": false,
-      "illustrativePricePlus45PercentUsd": 941.05,
+      "illustrativePricePlus45PercentUsd": 995.92,
       "stripeCheckout": {
         "mode": "live",
         "currency": "usd",
         "candidateProductId": "rw-wheelchair-1100227",
-        "plannedUnitAmountCents": 94105,
-        "priceStatus": "indicative_only",
+        "plannedUnitAmountCents": 99592,
+        "priceStatus": "retail_reference_plus_45_percent",
         "automaticTax": true,
         "proposedTaxCode": "txcd_32080003",
         "allowedShippingCountries": [
           "US"
         ],
         "plannedShippingAmountCents": 0,
-        "paymentLinkId": null,
-        "paymentLinkUrl": null,
-        "status": "pending verification and tax category confirmation"
-      }
+        "paymentLinkId": "plink_1UniymGKvz4VmgJnD7c3t7On",
+        "paymentLinkUrl": "https://buy.stripe.com/aFa8wP63a2OmdSg4X4eIw0H",
+        "status": "live_checkout_created_availability_confirmation_required"
+      },
+      "manufacturerModel": "9XT_PTO_33131"
     }
   ],
   "minimumMarkupRate": 0.45
