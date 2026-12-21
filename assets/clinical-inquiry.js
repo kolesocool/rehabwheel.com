@@ -8,7 +8,7 @@ document.addEventListener('DOMContentLoaded',()=>{
  const requested=mapping[params.get('inquiry')];if(requested)select.value=requested;
  const descriptions={
  'LegMaker Demo Request':['Product demonstration','Tell us about your organization and the LegMaker prototype features you would like to discuss.'],
- 'Clinical Evaluation':['Clinical evaluation inquiry','Describe your clinical or research setting and evaluation goals without including patient information.'],
+ 'Clinical Evaluation':['FREE 60-Day Equipment Evaluation Program','Tell us about your institution and evaluation goals to request a no-cost 60-day LegMaker evaluation. Participation is subject to equipment availability and institutional approval. Do not include patient information.'],
  'Deployment Planning':['Pilot and deployment planning','Share your organization type, approximate site requirements and intended pilot scope. Availability is not guaranteed.'],
  'Customer Support':['Customer inquiry','Tell us about a general product or prior inquiry. Do not include patient data, credentials or payment details.'],
  'Research Collaboration':['Research collaboration','Share your research institution, broad study interests and collaboration questions.'],
